@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-11-28T07:39:37+00:00",
-  "listingCount": 418,
+  "updatedAt": "2026-11-28T19:56:38+00:00",
+  "listingCount": 419,
   "sources": [
     {
       "name": "European Tech Opportunities",
       "url": "https://techopportunities.eu/api/v1/opportunities",
       "ok": true,
       "count": 400,
-      "checkedAt": "2026-11-28T07:39:37+00:00"
+      "checkedAt": "2026-11-28T19:56:38+00:00"
     },
     {
       "name": "Opportunity Desk",
       "url": "https://opportunitydesk.org/feed/",
       "ok": true,
-      "count": 5,
-      "checkedAt": "2026-11-28T07:39:37+00:00"
+      "count": 6,
+      "checkedAt": "2026-11-28T19:56:38+00:00"
     },
     {
       "name": "ScholarshipHunter",
       "url": "https://scholarshiphunter.app/feed.xml",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-11-28T07:39:37+00:00",
+      "checkedAt": "2026-11-28T19:56:38+00:00",
       "error": "HTTPError"
     },
     {
@@ -29,7 +29,7 @@
       "url": "https://www.grants.gov/rss/GG_NewOppByCategory.xml",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-11-28T07:39:37+00:00",
+      "checkedAt": "2026-11-28T19:56:38+00:00",
       "error": "URLError"
     },
     {
@@ -37,17 +37,71 @@
       "url": "https://api.grants.gov/v1/api/search2",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-11-28T07:39:37+00:00"
+      "checkedAt": "2026-11-28T19:56:38+00:00"
     },
     {
       "name": "ResearchRadar.at",
       "url": "https://researchradar.at/api/v1/grants",
       "ok": true,
       "count": 12,
-      "checkedAt": "2026-11-28T07:39:37+00:00"
+      "checkedAt": "2026-11-28T19:56:38+00:00"
     }
   ],
   "opportunities": [
+    {
+      "id": "opportunity desk:https://opportunitydesk.org/2026/11/28/youth-entrepreneurship-incubation-programme-2027/",
+      "title": "FATE Foundation Youth Entrepreneurship Incubation Programme (YEIP) 2027",
+      "type": "Opportunity",
+      "organizer": "Opportunity Desk listing",
+      "url": "https://opportunitydesk.org/2026/11/28/youth-entrepreneurship-incubation-programme-2027/",
+      "summary": "Deadline: January 16, 2027 Applications for the Youth Entrepreneurship Incubation Programme (YEIP) 2027 are now open. The Youth Entrepreneurship Incubation Programme (YEIP) is a free programme supported by Citi Foundation, designed to equip young Nigerians aged 18–35 with the financial literacy, business skills, mentorship, and funding to build businesses that actually work. Whether you’re an [...]",
+      "location": null,
+      "minAge": null,
+      "maxAge": null,
+      "eligibleCountries": [],
+      "budgetEur": null,
+      "deadline": "2027-01-16",
+      "source": "Opportunity Desk",
+      "sourceType": "Public API/RSS",
+      "sourceUpdatedAt": "2026-11-28T14:44:18+00:00",
+      "sourceConnector": "Opportunity Desk"
+    },
+    {
+      "id": "opportunity desk:https://opportunitydesk.org/2026/11/28/harry-frank-guggenheim-african-fellow-awards-2027-2028/",
+      "title": "Harry Frank Guggenheim African Fellow Awards 2027-2028 ($10,000 grant)",
+      "type": "Opportunity",
+      "organizer": "Opportunity Desk listing",
+      "url": "https://opportunitydesk.org/2026/11/28/harry-frank-guggenheim-african-fellow-awards-2027-2028/",
+      "summary": "Deadline: January 15, 2027 Applications are open for the Harry Frank Guggenheim African Fellow Awards 2027-2028. The Harry Frank Guggenheim African Fellow Awards (formerly the Harry Frank Guggenheim Young African Scholars) recognize African doctoral candidates studying aspects of violence on or directly related to the African continent. The Foundation welcomes proposals for the African Fellow [...]",
+      "location": null,
+      "minAge": null,
+      "maxAge": null,
+      "eligibleCountries": [],
+      "budgetEur": null,
+      "deadline": "2027-01-15",
+      "source": "Opportunity Desk",
+      "sourceType": "Public API/RSS",
+      "sourceUpdatedAt": "2026-11-28T14:25:08+00:00",
+      "sourceConnector": "Opportunity Desk"
+    },
+    {
+      "id": "opportunity desk:https://opportunitydesk.org/2026/11/28/africa-re-young-insurance-professionals-programme-2027/",
+      "title": "African Reinsurance Corporation (Africa Re) Young Insurance Professionals Programme (YIPP) – 2027",
+      "type": "Opportunity",
+      "organizer": "Opportunity Desk listing",
+      "url": "https://opportunitydesk.org/2026/11/28/africa-re-young-insurance-professionals-programme-2027/",
+      "summary": "Deadline: February 15, 2027 Applications are open for the African Reinsurance Corporation (Africa Re) Young Insurance Professionals Programme (YIPP) – 2027. The Young Insurance Professionals Programme (YIPP) is a free online training programme designed for young professionals under the age of 35 working in insurance and reinsurance companies, brokerage firms, supervisory authorities, and other related [...]",
+      "location": null,
+      "minAge": null,
+      "maxAge": null,
+      "eligibleCountries": [],
+      "budgetEur": null,
+      "deadline": "2027-02-15",
+      "source": "Opportunity Desk",
+      "sourceType": "Public API/RSS",
+      "sourceUpdatedAt": "2026-11-28T13:57:25+00:00",
+      "sourceConnector": "Opportunity Desk"
+    },
     {
       "id": "opportunity desk:https://opportunitydesk.org/2026/11/27/dot-climate-innovation-bootcamp-2026/",
       "title": "DOT Climate Innovation Bootcamp 2026",
@@ -100,42 +154,6 @@
       "source": "Opportunity Desk",
       "sourceType": "Public API/RSS",
       "sourceUpdatedAt": "2026-11-27T18:07:19+00:00",
-      "sourceConnector": "Opportunity Desk"
-    },
-    {
-      "id": "opportunity desk:https://opportunitydesk.org/2026/11/26/friends-of-pakistan-fellowship-2027/",
-      "title": "Friends of Pakistan Fellowship 2027 (Funded)",
-      "type": "Opportunity",
-      "organizer": "Opportunity Desk listing",
-      "url": "https://opportunitydesk.org/2026/11/26/friends-of-pakistan-fellowship-2027/",
-      "summary": "Deadline: December 11, 2026 Applications are open for the Friends of Pakistan Fellowship 2027. Pakistan has extraordinary leaders working on big social problems. Scale is the next frontier. Each year, a small cohort of Pakistani leaders spends seven days in Northern Pakistan refining their model for scale. They leave with a sharper operating approach, an [...]",
-      "location": null,
-      "minAge": null,
-      "maxAge": null,
-      "eligibleCountries": [],
-      "budgetEur": null,
-      "deadline": "2026-12-11",
-      "source": "Opportunity Desk",
-      "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-11-26T11:22:13+00:00",
-      "sourceConnector": "Opportunity Desk"
-    },
-    {
-      "id": "opportunity desk:https://opportunitydesk.org/2026/11/25/10-global-scholarship-opportunities-currently-open-november-25-2026/",
-      "title": "10 Global Scholarship Opportunities Currently Open – November 25, 2026",
-      "type": "Opportunity",
-      "organizer": "Opportunity Desk listing",
-      "url": "https://opportunitydesk.org/2026/11/25/10-global-scholarship-opportunities-currently-open-november-25-2026/",
-      "summary": "1. ANSO-CAS-TWAS/UNESCO PhD Scholarship 2026-2027 (Funded)The ANSO-CAS-TWAS/UNESCO PhD Scholarship supports outstanding students from developing countries to pursue full-time doctoral study at the University of Science and Technology of China, the University of Chinese Academy of Sciences, or institutes of the Chinese Academy of Sciences. Up to 40 PhD candidates are selected annually under the TWAS/UNESCO [...]",
-      "location": null,
-      "minAge": null,
-      "maxAge": null,
-      "eligibleCountries": [],
-      "budgetEur": null,
-      "deadline": null,
-      "source": "Opportunity Desk",
-      "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-11-25T21:55:55+00:00",
       "sourceConnector": "Opportunity Desk"
     },
     {
