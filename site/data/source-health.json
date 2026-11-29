@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-11-28T15:30:17+00:00",
+  "checkedAt": "2026-11-29T15:32:33+00:00",
   "total": 51,
-  "reachable": 40,
+  "reachable": 39,
   "sources": {
     "https://youth.europa.eu/go-abroad_en": {
-      "ok": false,
-      "status": 429,
-      "error": "HTTP error"
+      "ok": true,
+      "status": 200,
+      "url": "https://youth.europa.eu/go-abroad_en"
     },
     "https://erasmus-plus.ec.europa.eu/opportunities/individuals/youth-exchanges-and-activities": {
       "ok": true,
@@ -39,9 +39,9 @@
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-search"
     },
     "https://www.daad.de/en/study-and-research-in-germany/scholarships/": {
-      "ok": true,
-      "status": 200,
-      "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/"
+      "ok": false,
+      "status": 403,
+      "error": "HTTPError"
     },
     "https://campusbourses.campusfrance.org/": {
       "ok": true,
@@ -129,9 +129,9 @@
       "url": "https://a2ascholarships.iccr.gov.in/"
     },
     "https://studyinindia.gov.in/": {
-      "ok": true,
-      "status": 200,
-      "url": "https://studyinindia.gov.in/"
+      "ok": false,
+      "status": null,
+      "error": "URLError"
     },
     "https://www.dfat.gov.au/people-to-people/australia-awards": {
       "ok": false,
