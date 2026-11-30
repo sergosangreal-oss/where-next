@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-11-29T15:32:33+00:00",
+  "checkedAt": "2026-11-30T19:10:59+00:00",
   "total": 51,
-  "reachable": 39,
+  "reachable": 41,
   "sources": {
     "https://youth.europa.eu/go-abroad_en": {
       "ok": true,
@@ -129,9 +129,9 @@
       "url": "https://a2ascholarships.iccr.gov.in/"
     },
     "https://studyinindia.gov.in/": {
-      "ok": false,
-      "status": null,
-      "error": "URLError"
+      "ok": true,
+      "status": 200,
+      "url": "https://studyinindia.gov.in/"
     },
     "https://www.dfat.gov.au/people-to-people/australia-awards": {
       "ok": false,
@@ -154,9 +154,9 @@
       "url": "https://www.mitacs.ca/our-programs/globalink-research-internship-students/"
     },
     "https://www.oas.org/en/scholarships/": {
-      "ok": false,
-      "status": 403,
-      "error": "HTTPError"
+      "ok": true,
+      "status": 200,
+      "url": "https://www.oas.org/en/scholarships/"
     },
     "https://web.icetex.gov.co/becas/becas-para-estudios-en-el-exterior": {
       "ok": true,
