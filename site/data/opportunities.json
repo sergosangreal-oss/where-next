@@ -1,34 +1,34 @@
 {
-  "updatedAt": "2026-11-30T08:06:42+00:00",
-  "listingCount": 419,
+  "updatedAt": "2026-12-01T01:53:25+00:00",
+  "listingCount": 421,
   "sources": [
     {
       "name": "European Tech Opportunities",
       "url": "https://techopportunities.eu/api/v1/opportunities",
       "ok": true,
       "count": 400,
-      "checkedAt": "2026-11-30T08:06:42+00:00"
+      "checkedAt": "2026-12-01T01:53:25+00:00"
     },
     {
       "name": "Opportunity Desk",
       "url": "https://opportunitydesk.org/feed/",
       "ok": true,
-      "count": 6,
-      "checkedAt": "2026-11-30T08:06:42+00:00"
+      "count": 8,
+      "checkedAt": "2026-12-01T01:53:25+00:00"
     },
     {
       "name": "ScholarshipHunter",
       "url": "https://scholarshiphunter.app/feed.xml",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-11-30T08:06:42+00:00"
+      "checkedAt": "2026-12-01T01:53:25+00:00"
     },
     {
       "name": "Grants.gov RSS",
       "url": "https://www.grants.gov/rss/GG_NewOppByCategory.xml",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-11-30T08:06:42+00:00",
+      "checkedAt": "2026-12-01T01:53:25+00:00",
       "error": "URLError"
     },
     {
@@ -36,17 +36,107 @@
       "url": "https://api.grants.gov/v1/api/search2",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-11-30T08:06:42+00:00"
+      "checkedAt": "2026-12-01T01:53:25+00:00"
     },
     {
       "name": "ResearchRadar.at",
       "url": "https://researchradar.at/api/v1/grants",
       "ok": true,
       "count": 12,
-      "checkedAt": "2026-11-30T08:06:42+00:00"
+      "checkedAt": "2026-12-01T01:53:25+00:00"
     }
   ],
   "opportunities": [
+    {
+      "id": "opportunity desk:https://opportunitydesk.org/2026/11/30/cdc-evaluation-fellowship-program-class-of-2027/",
+      "title": "CDC Evaluation Fellowship Program Class of 2027",
+      "type": "Opportunity",
+      "organizer": "Opportunity Desk listing",
+      "url": "https://opportunitydesk.org/2026/11/30/cdc-evaluation-fellowship-program-class-of-2027/",
+      "summary": "Deadline: January 7, 2027 Applications are open for the CDC Evaluation Fellowship Program Class of 2027. The CDC Evaluation Fellowship Program (EFP) is a two-year fellowship that enhances the quality and impact of public health programs and services. Fellows apply and strengthen evaluation skills while working in their host site to build, expand, or improve [...]",
+      "location": null,
+      "minAge": null,
+      "maxAge": null,
+      "eligibleCountries": [],
+      "budgetEur": null,
+      "deadline": "2027-01-07",
+      "source": "Opportunity Desk",
+      "sourceType": "Public API/RSS",
+      "sourceUpdatedAt": "2026-11-30T13:54:05+00:00",
+      "sourceConnector": "Opportunity Desk"
+    },
+    {
+      "id": "opportunity desk:https://opportunitydesk.org/2026/11/30/sap-young-professionals-program-2027/",
+      "title": "SAP Young Professionals Program 2027",
+      "type": "Opportunity",
+      "organizer": "Opportunity Desk listing",
+      "url": "https://opportunitydesk.org/2026/11/30/sap-young-professionals-program-2027/",
+      "summary": "Deadline: Unspecified Applications are open for the SAP Young Professionals Program 2027. The SAP Young Professionals program is a free, full-time training initiative for recent graduates who are unemployed or underemployed and eager to launch a career in Tech consulting. Over 2-3 months, participants gain hands-on experience with SAP S/4HANA, Business Data Cloud, Analytics Cloud, and [...]",
+      "location": null,
+      "minAge": null,
+      "maxAge": null,
+      "eligibleCountries": [],
+      "budgetEur": null,
+      "deadline": null,
+      "source": "Opportunity Desk",
+      "sourceType": "Public API/RSS",
+      "sourceUpdatedAt": "2026-11-30T13:39:03+00:00",
+      "sourceConnector": "Opportunity Desk"
+    },
+    {
+      "id": "opportunity desk:https://opportunitydesk.org/2026/11/30/sage-impact-entrepreneurship-program-2027/",
+      "title": "Sage Impact Entrepreneurship Program 2027",
+      "type": "Opportunity",
+      "organizer": "Opportunity Desk listing",
+      "url": "https://opportunitydesk.org/2026/11/30/sage-impact-entrepreneurship-program-2027/",
+      "summary": "Deadline: January 15, 2027 Applications are open for the Sage Impact Entrepreneurship Program 2027. The Sage Impact Entrepreneurship Program, delivered in partnership with Sage Foundation, supports early-stage startups developing B2B software solutions that help small and medium-sized businesses (SMBs) become more sustainable, and efficient. Through mentoring, Sage product support, grants, strategic training, and connections to [...]",
+      "location": null,
+      "minAge": null,
+      "maxAge": null,
+      "eligibleCountries": [],
+      "budgetEur": null,
+      "deadline": "2027-01-15",
+      "source": "Opportunity Desk",
+      "sourceType": "Public API/RSS",
+      "sourceUpdatedAt": "2026-11-30T13:25:28+00:00",
+      "sourceConnector": "Opportunity Desk"
+    },
+    {
+      "id": "opportunity desk:https://opportunitydesk.org/2026/11/30/iiasa-young-scientists-summer-program-2027/",
+      "title": "IIASA Young Scientists Summer Program 2027",
+      "type": "Opportunity",
+      "organizer": "Opportunity Desk listing",
+      "url": "https://opportunitydesk.org/2026/11/30/iiasa-young-scientists-summer-program-2027/",
+      "summary": "Deadline: January 10, 2027 Applications are open for the IIASA Young Scientists Summer Program 2027. Advance your doctoral research and explore its relevance to global sustainability challenges. Join an international cohort of around 50 PhD researchers for three months of mentored research, interdisciplinary exchange, and professional development at IIASA. Over three months, you will work [...]",
+      "location": null,
+      "minAge": null,
+      "maxAge": null,
+      "eligibleCountries": [],
+      "budgetEur": null,
+      "deadline": "2027-01-10",
+      "source": "Opportunity Desk",
+      "sourceType": "Public API/RSS",
+      "sourceUpdatedAt": "2026-11-30T12:50:15+00:00",
+      "sourceConnector": "Opportunity Desk"
+    },
+    {
+      "id": "opportunity desk:https://opportunitydesk.org/2026/11/30/icsi-youth-fellowship-programme-2027-2028/",
+      "title": "Innocent Chukwuma Social Impact (ICSI) Youth Fellowship Programme 2027-2028",
+      "type": "Opportunity",
+      "organizer": "Opportunity Desk listing",
+      "url": "https://opportunitydesk.org/2026/11/30/icsi-youth-fellowship-programme-2027-2028/",
+      "summary": "Deadline: January 8, 2027 Applications are open for the ICSI Youth Fellowship Programme 2027-2028. The ICSI Youth Fellowship Programme is the flagship initiative of the Chair. It supports young people to catalyse systems and sectoral transitions in Nigeria through their social change initiatives in communities, social enterprises, nonprofit organisations, research, and influence on development policy [...]",
+      "location": null,
+      "minAge": null,
+      "maxAge": null,
+      "eligibleCountries": [],
+      "budgetEur": null,
+      "deadline": "2027-01-08",
+      "source": "Opportunity Desk",
+      "sourceType": "Public API/RSS",
+      "sourceUpdatedAt": "2026-11-30T11:49:46+00:00",
+      "sourceConnector": "Opportunity Desk"
+    },
     {
       "id": "opportunity desk:https://opportunitydesk.org/2026/11/28/youth-entrepreneurship-incubation-programme-2027/",
       "title": "FATE Foundation Youth Entrepreneurship Incubation Programme (YEIP) 2027",
@@ -99,60 +189,6 @@
       "source": "Opportunity Desk",
       "sourceType": "Public API/RSS",
       "sourceUpdatedAt": "2026-11-28T13:57:25+00:00",
-      "sourceConnector": "Opportunity Desk"
-    },
-    {
-      "id": "opportunity desk:https://opportunitydesk.org/2026/11/27/dot-climate-innovation-bootcamp-2026/",
-      "title": "DOT Climate Innovation Bootcamp 2026",
-      "type": "Opportunity",
-      "organizer": "Opportunity Desk listing",
-      "url": "https://opportunitydesk.org/2026/11/27/dot-climate-innovation-bootcamp-2026/",
-      "summary": "Deadline: Ongoing Applications are open for the Digital Opportunity Trust (DOT) Climate Innovation Bootcamp 2026. The world needs bold, youth-led climate solutions now more than ever. Whether your idea is just starting or you’ve already piloted a project, scaling it requires the right tools, mindset, and strategies. The Climate Innovation Bootcamp is designed for youth [...]",
-      "location": null,
-      "minAge": null,
-      "maxAge": null,
-      "eligibleCountries": [],
-      "budgetEur": null,
-      "deadline": null,
-      "source": "Opportunity Desk",
-      "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-11-27T18:30:00+00:00",
-      "sourceConnector": "Opportunity Desk"
-    },
-    {
-      "id": "opportunity desk:https://opportunitydesk.org/2026/11/27/eu-india-young-leaders-exchange-programme-2026-2027/",
-      "title": "EU–India Young Leaders Exchange Programme 2026–2027 (Funded)",
-      "type": "Opportunity",
-      "organizer": "Opportunity Desk listing",
-      "url": "https://opportunitydesk.org/2026/11/27/eu-india-young-leaders-exchange-programme-2026-2027/",
-      "summary": "Deadline: December 11, 2026 The European Union Delegation to India invites young professionals and emerging leaders from the European Union and India to apply for the EU–India Young Leaders Exchange Programme 2026–2027. The initiative brings emerging leaders together to strengthen dialogue, build connections and contribute new ideas to the EU–India Strategic Partnership. The programme will [...]",
-      "location": null,
-      "minAge": null,
-      "maxAge": null,
-      "eligibleCountries": [],
-      "budgetEur": null,
-      "deadline": "2026-12-11",
-      "source": "Opportunity Desk",
-      "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-11-27T18:26:23+00:00",
-      "sourceConnector": "Opportunity Desk"
-    },
-    {
-      "id": "opportunity desk:https://opportunitydesk.org/2026/11/27/queen-elizabeth-commonwealth-scholarships-2027/",
-      "title": "Queen Elizabeth Commonwealth Scholarships 2027 (Fully-funded)",
-      "type": "Opportunity",
-      "organizer": "Opportunity Desk listing",
-      "url": "https://opportunitydesk.org/2026/11/27/queen-elizabeth-commonwealth-scholarships-2027/",
-      "summary": "Deadline: January 13, 2027 Applications are open for the Queen Elizabeth Commonwealth Scholarships 2027. The Queen Elizabeth Commonwealth Scholarships (QECS) offer a unique opportunity to study a two-year master’s degree in a low or middle-income Commonwealth country. Aimed at students who are committed to creating change in their communities, the scholarships are a life-changing opportunity [...]",
-      "location": null,
-      "minAge": null,
-      "maxAge": null,
-      "eligibleCountries": [],
-      "budgetEur": null,
-      "deadline": "2027-01-13",
-      "source": "Opportunity Desk",
-      "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-11-27T18:07:19+00:00",
       "sourceConnector": "Opportunity Desk"
     },
     {
