@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-04T14:50:01+00:00",
+  "checkedAt": "2026-12-05T15:37:09+00:00",
   "total": 51,
-  "reachable": 41,
+  "reachable": 40,
   "sources": {
     "https://youth.europa.eu/go-abroad_en": {
-      "ok": true,
-      "status": 200,
-      "url": "https://youth.europa.eu/go-abroad_en"
+      "ok": false,
+      "status": 429,
+      "error": "HTTP error"
     },
     "https://erasmus-plus.ec.europa.eu/opportunities/individuals/youth-exchanges-and-activities": {
       "ok": true,
@@ -19,9 +19,9 @@
       "url": "https://youth.europa.eu/solidarity_en"
     },
     "https://programmes.eurodesk.eu/": {
-      "ok": false,
-      "status": 403,
-      "error": "HTTPError"
+      "ok": true,
+      "status": 200,
+      "url": "https://programmes.eurodesk.eu/en"
     },
     "https://www.salto-youth.net/tools/european-training-calendar/": {
       "ok": true,
@@ -40,8 +40,8 @@
     },
     "https://www.daad.de/en/study-and-research-in-germany/scholarships/": {
       "ok": false,
-      "status": 403,
-      "error": "HTTPError"
+      "status": null,
+      "error": "URLError"
     },
     "https://campusbourses.campusfrance.org/": {
       "ok": true,
@@ -129,9 +129,9 @@
       "url": "https://a2ascholarships.iccr.gov.in/"
     },
     "https://studyinindia.gov.in/": {
-      "ok": false,
-      "status": null,
-      "error": "URLError"
+      "ok": true,
+      "status": 200,
+      "url": "https://studyinindia.gov.in/"
     },
     "https://www.dfat.gov.au/people-to-people/australia-awards": {
       "ok": false,
@@ -154,9 +154,9 @@
       "url": "https://www.mitacs.ca/our-programs/globalink-research-internship-students/"
     },
     "https://www.oas.org/en/scholarships/": {
-      "ok": true,
-      "status": 200,
-      "url": "https://www.oas.org/en/scholarships/"
+      "ok": false,
+      "status": 403,
+      "error": "HTTPError"
     },
     "https://web.icetex.gov.co/becas/becas-para-estudios-en-el-exterior": {
       "ok": true,
@@ -180,7 +180,7 @@
     },
     "https://www.a-star.edu.sg/gis/join-us/students": {
       "ok": true,
-      "status": 202,
+      "status": 200,
       "url": "https://www.a-star.edu.sg/gis/join-us/students"
     },
     "https://www.nus.edu.sg/oam/scholarships": {
@@ -194,9 +194,9 @@
       "url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards"
     },
     "https://www.moe.gov.sg/financial-matters/awards-scholarships/asean-scholarships": {
-      "ok": true,
-      "status": 202,
-      "url": "https://www.moe.gov.sg/financial-matters/awards-scholarships/asean-scholarships"
+      "ok": false,
+      "status": 404,
+      "error": "HTTP error"
     },
     "https://www.worldbank.org/en/programs/scholarships": {
       "ok": true,
