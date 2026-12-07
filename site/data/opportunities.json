@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T20:25:03+00:00",
+  "updatedAt": "2026-12-07T07:57:43+00:00",
   "listingCount": 418,
   "sources": [
     {
@@ -7,28 +7,28 @@
       "url": "https://techopportunities.eu/api/v1/opportunities",
       "ok": true,
       "count": 400,
-      "checkedAt": "2026-12-06T20:25:03+00:00"
+      "checkedAt": "2026-12-07T07:57:43+00:00"
     },
     {
       "name": "Opportunity Desk",
       "url": "https://opportunitydesk.org/feed/",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-12-06T20:25:03+00:00"
+      "checkedAt": "2026-12-07T07:57:43+00:00"
     },
     {
       "name": "ScholarshipHunter",
       "url": "https://scholarshiphunter.app/feed.xml",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-06T20:25:03+00:00"
+      "checkedAt": "2026-12-07T07:57:43+00:00"
     },
     {
       "name": "Grants.gov RSS",
       "url": "https://www.grants.gov/rss/GG_NewOppByCategory.xml",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-06T20:25:03+00:00",
+      "checkedAt": "2026-12-07T07:57:43+00:00",
       "error": "ParseError"
     },
     {
@@ -36,17 +36,71 @@
       "url": "https://api.grants.gov/v1/api/search2",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-06T20:25:03+00:00"
+      "checkedAt": "2026-12-07T07:57:43+00:00"
     },
     {
       "name": "ResearchRadar.at",
       "url": "https://researchradar.at/api/v1/grants",
       "ok": true,
       "count": 12,
-      "checkedAt": "2026-12-06T20:25:03+00:00"
+      "checkedAt": "2026-12-07T07:57:43+00:00"
     }
   ],
   "opportunities": [
+    {
+      "id": "opportunity desk:https://opportunitydesk.org/2026/12/07/seme-city-next-impact-program-2027/",
+      "title": "Sèmè City NEXT IMPACT Program 2027 (up to $7,000)",
+      "type": "Opportunity",
+      "organizer": "Opportunity Desk listing",
+      "url": "https://opportunitydesk.org/2026/12/07/seme-city-next-impact-program-2027/",
+      "summary": "Deadline: December 15, 2026 Do you have an innovative idea and want to turn it into a viable entrepreneurial project? Apply now for the Sèmè City NEXT IMPACT Program 2027. NEXT IMPACT is an initiative of the Government of Benin, implemented by the Sèmè City Development Agency (ADSC) as part of the Vocational Training and [...]",
+      "location": null,
+      "minAge": null,
+      "maxAge": null,
+      "eligibleCountries": [],
+      "budgetEur": null,
+      "deadline": "2026-12-15",
+      "source": "Opportunity Desk",
+      "sourceType": "Public API/RSS",
+      "sourceUpdatedAt": "2026-12-07T07:49:13+00:00",
+      "sourceConnector": "Opportunity Desk"
+    },
+    {
+      "id": "opportunity desk:https://opportunitydesk.org/2026/12/07/african-migration-health-policy-dialogue-and-training-workshop-2027/",
+      "title": "African Migration & Health Policy Dialogue and Training Workshop 2027 (Funded)",
+      "type": "Opportunity",
+      "organizer": "Opportunity Desk listing",
+      "url": "https://opportunitydesk.org/2026/12/07/african-migration-health-policy-dialogue-and-training-workshop-2027/",
+      "summary": "Deadline: December 30, 2026 Applications are open for the African Migration & Health Policy Dialogue and Training Workshop 2027. Following the 2025 Winter School and the 2026 Spring School, the CoRE-MH is running an African Migration & Health Policy Dialogue and Training Workshop in March 2027, organised with Uppsala University and Addis Ababa University. The [...]",
+      "location": null,
+      "minAge": null,
+      "maxAge": null,
+      "eligibleCountries": [],
+      "budgetEur": null,
+      "deadline": "2026-12-30",
+      "source": "Opportunity Desk",
+      "sourceType": "Public API/RSS",
+      "sourceUpdatedAt": "2026-12-07T05:58:53+00:00",
+      "sourceConnector": "Opportunity Desk"
+    },
+    {
+      "id": "opportunity desk:https://opportunitydesk.org/2026/12/07/google-play-x-unity-game-developer-training-program-2027/",
+      "title": "Google Play x Unity Game Developer Training Program 2027",
+      "type": "Opportunity",
+      "organizer": "Opportunity Desk listing",
+      "url": "https://opportunitydesk.org/2026/12/07/google-play-x-unity-game-developer-training-program-2027/",
+      "summary": "Deadline: December 13, 2026 Applications are open for the Google Play x Unity Game Developer Training Program 2027. This is a structured learning program designed to help learners build practical game development skills and work towards a Unity Certified Associate certification. Choose a track, learn at your own pace, get support from industry experts and [...]",
+      "location": null,
+      "minAge": null,
+      "maxAge": null,
+      "eligibleCountries": [],
+      "budgetEur": null,
+      "deadline": "2026-12-13",
+      "source": "Opportunity Desk",
+      "sourceType": "Public API/RSS",
+      "sourceUpdatedAt": "2026-12-07T05:47:08+00:00",
+      "sourceConnector": "Opportunity Desk"
+    },
     {
       "id": "opportunity desk:https://opportunitydesk.org/2026/12/04/final-call-applications-for-the-opportunity-desk-impact-challenge-odic-2026-are-closing-soon/",
       "title": "Final Call : Application for the Opportunity Desk Impact Challenge (ODIC) 2026 is Closing Soon!",
@@ -81,60 +135,6 @@
       "source": "Opportunity Desk",
       "sourceType": "Public API/RSS",
       "sourceUpdatedAt": "2026-12-04T13:52:12+00:00",
-      "sourceConnector": "Opportunity Desk"
-    },
-    {
-      "id": "opportunity desk:https://opportunitydesk.org/2026/12/04/cornell-tech-digital-life-initiative-postdoc-fellowship-2027-2028/",
-      "title": "Cornell Tech Digital Life Initiative Postdoc Fellowship 2027-2028",
-      "type": "Opportunity",
-      "organizer": "Opportunity Desk listing",
-      "url": "https://opportunitydesk.org/2026/12/04/cornell-tech-digital-life-initiative-postdoc-fellowship-2027-2028/",
-      "summary": "Deadline: Unspecified Applications are open for the Cornell Tech Digital Life Initiative Postdoc Fellowship 2027-2028. The Digital Life Initiative (DLI) is pleased to invite applications for its 2027-28 postdoctoral research fellowship supporting research in ethics, politics, and quality of life in digital societies, on topics such as privacy, bias and unfair discrimination, AI ethics and [...]",
-      "location": null,
-      "minAge": null,
-      "maxAge": null,
-      "eligibleCountries": [],
-      "budgetEur": null,
-      "deadline": null,
-      "source": "Opportunity Desk",
-      "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-04T12:37:44+00:00",
-      "sourceConnector": "Opportunity Desk"
-    },
-    {
-      "id": "opportunity desk:https://opportunitydesk.org/2026/12/04/global-undergraduate-exchange-program-2027-2028/",
-      "title": "U.S. Department of State Global Undergraduate Exchange Program (Global UGRAD) 2027-2028",
-      "type": "Opportunity",
-      "organizer": "Opportunity Desk listing",
-      "url": "https://opportunitydesk.org/2026/12/04/global-undergraduate-exchange-program-2027-2028/",
-      "summary": "Deadline: January 11, 2027 Applications are open for the U.S. Department of State Global Undergraduate Exchange Program (Global UGRAD) 2027-2028. Sponsored by the U.S. Department of State’s Bureau of Educational and Cultural Affairs, the Global Undergraduate Exchange Program (Global UGRAD) brings exceptional undergraduate student leaders from over 50 countries to U.S. colleges and universities for [...]",
-      "location": null,
-      "minAge": null,
-      "maxAge": null,
-      "eligibleCountries": [],
-      "budgetEur": null,
-      "deadline": "2027-01-11",
-      "source": "Opportunity Desk",
-      "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-04T11:39:51+00:00",
-      "sourceConnector": "Opportunity Desk"
-    },
-    {
-      "id": "opportunity desk:https://opportunitydesk.org/2026/12/03/23-job-opportunities-across-various-sectors/",
-      "title": "23 Job Opportunities Across Various Sectors Currently Open  – December 3, 2026",
-      "type": "Opportunity",
-      "organizer": "Opportunity Desk listing",
-      "url": "https://opportunitydesk.org/2026/12/03/23-job-opportunities-across-various-sectors/",
-      "summary": "1. EBRD – Associate, Gender and Economic Inclusion (United Kingdom)The European Bank for Reconstruction and Development seeks a professional to advance financial inclusion and entrepreneurship through investment projects, policy engagement and technical assistance. Applicants should have postgraduate training in economics, international development or a related discipline, strong analytical skills and relevant policy or inclusion experience.Click [...]",
-      "location": null,
-      "minAge": null,
-      "maxAge": null,
-      "eligibleCountries": [],
-      "budgetEur": null,
-      "deadline": null,
-      "source": "Opportunity Desk",
-      "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-03T17:27:38+00:00",
       "sourceConnector": "Opportunity Desk"
     },
     {
