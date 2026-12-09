@@ -1,34 +1,34 @@
 {
-  "updatedAt": "2026-12-08T18:11:12+00:00",
-  "listingCount": 424,
+  "updatedAt": "2026-12-09T03:44:41+00:00",
+  "listingCount": 426,
   "sources": [
     {
       "name": "European Tech Opportunities",
       "url": "https://techopportunities.eu/api/v1/opportunities",
       "ok": true,
       "count": 400,
-      "checkedAt": "2026-12-08T18:11:12+00:00"
+      "checkedAt": "2026-12-09T03:44:41+00:00"
     },
     {
       "name": "Opportunity Desk",
       "url": "https://opportunitydesk.org/feed/",
       "ok": true,
-      "count": 7,
-      "checkedAt": "2026-12-08T18:11:12+00:00"
+      "count": 9,
+      "checkedAt": "2026-12-09T03:44:41+00:00"
     },
     {
       "name": "ScholarshipHunter",
       "url": "https://scholarshiphunter.app/feed.xml",
       "ok": true,
       "count": 4,
-      "checkedAt": "2026-12-08T18:11:12+00:00"
+      "checkedAt": "2026-12-09T03:44:41+00:00"
     },
     {
       "name": "Grants.gov RSS",
       "url": "https://www.grants.gov/rss/GG_NewOppByCategory.xml",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-08T18:11:12+00:00",
+      "checkedAt": "2026-12-09T03:44:41+00:00",
       "error": "ParseError"
     },
     {
@@ -36,17 +36,89 @@
       "url": "https://api.grants.gov/v1/api/search2",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-08T18:11:12+00:00"
+      "checkedAt": "2026-12-09T03:44:41+00:00"
     },
     {
       "name": "ResearchRadar.at",
       "url": "https://researchradar.at/api/v1/grants",
       "ok": true,
       "count": 12,
-      "checkedAt": "2026-12-08T18:11:12+00:00"
+      "checkedAt": "2026-12-09T03:44:41+00:00"
     }
   ],
   "opportunities": [
+    {
+      "id": "opportunity desk:https://opportunitydesk.org/2026/12/09/synapse-youth-facilitator/",
+      "title": "Apply to be a Synapse Youth Facilitator",
+      "type": "Opportunity",
+      "organizer": "Opportunity Desk listing",
+      "url": "https://opportunitydesk.org/2026/12/09/synapse-youth-facilitator/",
+      "summary": "Deadline: January 15, 2027 Apply to be trained as a Youth Facilitator in Systems Thinking and lead virtual exchanges that connect young people across Africa and Europe. Climate change, youth unemployment, digital exclusion: the challenges young people face do not have a single cause, and they do not stop at borders. Systems Thinking is the [...]",
+      "location": null,
+      "minAge": null,
+      "maxAge": null,
+      "eligibleCountries": [],
+      "budgetEur": null,
+      "deadline": "2027-01-15",
+      "source": "Opportunity Desk",
+      "sourceType": "Public API/RSS",
+      "sourceUpdatedAt": "2026-12-09T03:40:05+00:00",
+      "sourceConnector": "Opportunity Desk"
+    },
+    {
+      "id": "opportunity desk:https://opportunitydesk.org/2026/12/09/eu-public-affairs-and-communication-intern-2027/",
+      "title": "Society of Audiovisual Authors EU Public Affairs and Communication Internship 2027",
+      "type": "Opportunity",
+      "organizer": "Opportunity Desk listing",
+      "url": "https://opportunitydesk.org/2026/12/09/eu-public-affairs-and-communication-intern-2027/",
+      "summary": "Deadline: January 4, 2027 Applications are open for the Society of Audiovisual Authors EU Public Affairs and Communication Internship 2027. Join a small team to gain hands-on experience of the European audiovisual landscape and the development of legislation and policies at the EU Commission, Parliament and Council levels. Your main tasks will be monitoring copyright, [...]",
+      "location": null,
+      "minAge": null,
+      "maxAge": null,
+      "eligibleCountries": [],
+      "budgetEur": null,
+      "deadline": "2027-01-04",
+      "source": "Opportunity Desk",
+      "sourceType": "Public API/RSS",
+      "sourceUpdatedAt": "2026-12-09T01:49:00+00:00",
+      "sourceConnector": "Opportunity Desk"
+    },
+    {
+      "id": "opportunity desk:https://opportunitydesk.org/2026/12/09/joseph-p-kennedy-jr-foundation-public-policy-fellowship-2027/",
+      "title": "Joseph P. Kennedy, Jr. Foundation Public Policy Fellowship 2027",
+      "type": "Opportunity",
+      "organizer": "Opportunity Desk listing",
+      "url": "https://opportunitydesk.org/2026/12/09/joseph-p-kennedy-jr-foundation-public-policy-fellowship-2027/",
+      "summary": "Deadline: January 15, 2027 Applications are open for the Joseph P. Kennedy, Jr. Foundation Public Policy Fellowship 2027. The Joseph P. Kennedy, Jr. Foundation Public Policy Fellowship is a one-year, full-time, intensive experience in Washington, D.C. They seek exemplary professionals and/or a person with a disability, or a family member of someone with intellectual or [...]",
+      "location": null,
+      "minAge": null,
+      "maxAge": null,
+      "eligibleCountries": [],
+      "budgetEur": null,
+      "deadline": "2027-01-15",
+      "source": "Opportunity Desk",
+      "sourceType": "Public API/RSS",
+      "sourceUpdatedAt": "2026-12-09T01:30:00+00:00",
+      "sourceConnector": "Opportunity Desk"
+    },
+    {
+      "id": "opportunity desk:https://opportunitydesk.org/2026/12/09/king-center-on-global-development-predoctoral-research-fellows-program-2027-2028/",
+      "title": "King Center on Global Development Predoctoral Research Fellows Program 2027-2028",
+      "type": "Opportunity",
+      "organizer": "Opportunity Desk listing",
+      "url": "https://opportunitydesk.org/2026/12/09/king-center-on-global-development-predoctoral-research-fellows-program-2027-2028/",
+      "summary": "Deadline: January 4, 2027 Applications are open for the King Center on Global Development’s Predoctoral Research Fellows Program 2027. The King Center on Global Development’s Predoctoral Research Fellows program is a two-year, full-time research fellowship that prepares recent college graduates for careers in academic research focused on global development and poverty alleviation. Fellows are appointed [...]",
+      "location": null,
+      "minAge": null,
+      "maxAge": null,
+      "eligibleCountries": [],
+      "budgetEur": null,
+      "deadline": "2027-01-04",
+      "source": "Opportunity Desk",
+      "sourceType": "Public API/RSS",
+      "sourceUpdatedAt": "2026-12-09T01:10:00+00:00",
+      "sourceConnector": "Opportunity Desk"
+    },
     {
       "id": "opportunity desk:https://opportunitydesk.org/2026/12/08/undp-seoul-policy-centre-internship-applied-innovation-and-technologies-unit/",
       "title": "UNDP Seoul Policy Centre Internship – Applied Innovation and Technologies Unit",
@@ -135,42 +207,6 @@
       "source": "Opportunity Desk",
       "sourceType": "Public API/RSS",
       "sourceUpdatedAt": "2026-12-08T07:05:30+00:00",
-      "sourceConnector": "Opportunity Desk"
-    },
-    {
-      "id": "opportunity desk:https://opportunitydesk.org/2026/12/08/lse-kuwait-programme-policy-research-workshop-2027/",
-      "title": "LSE Kuwait Programme Policy Research Workshop 2027",
-      "type": "Opportunity",
-      "organizer": "Opportunity Desk listing",
-      "url": "https://opportunitydesk.org/2026/12/08/lse-kuwait-programme-policy-research-workshop-2027/",
-      "summary": "Deadline: January 20, 2027 Applications for the LSE Kuwait Programme Policy Research Workshop 2027 are now open. The LSE-Kuwait Programme is pleased to accept applications for a policy training workshop, titled The Impact of Generative-AI on Social Communication, to be held in Kuwait from 28-29 March 2027. The LSE Kuwait Programme is hosted at the [...]",
-      "location": null,
-      "minAge": null,
-      "maxAge": null,
-      "eligibleCountries": [],
-      "budgetEur": null,
-      "deadline": "2027-01-20",
-      "source": "Opportunity Desk",
-      "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-08T01:11:00+00:00",
-      "sourceConnector": "Opportunity Desk"
-    },
-    {
-      "id": "opportunity desk:https://opportunitydesk.org/2026/12/07/cambridge-digital-minds-fellowship-2027/",
-      "title": "Cambridge Digital Minds Fellowship 2027 (Funded)",
-      "type": "Opportunity",
-      "organizer": "Opportunity Desk listing",
-      "url": "https://opportunitydesk.org/2026/12/07/cambridge-digital-minds-fellowship-2027/",
-      "summary": "Deadline: January 31, 2027 Applications are open for the Cambridge Digital Minds Fellowship 2027. Cambridge Digital Minds is a research group at the University of Cambridge, led by Lucius Caviola. They work on open questions about digital minds, such as whether AI systems could have consciousness, welfare or moral status, and how society should respond. [...]",
-      "location": null,
-      "minAge": null,
-      "maxAge": null,
-      "eligibleCountries": [],
-      "budgetEur": null,
-      "deadline": "2027-01-31",
-      "source": "Opportunity Desk",
-      "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-07T13:59:55+00:00",
       "sourceConnector": "Opportunity Desk"
     },
     {
