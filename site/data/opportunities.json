@@ -1,34 +1,35 @@
 {
-  "updatedAt": "2026-12-12T05:48:19+00:00",
-  "listingCount": 422,
+  "updatedAt": "2026-12-12T22:00:02+00:00",
+  "listingCount": 423,
   "sources": [
     {
       "name": "European Tech Opportunities",
       "url": "https://techopportunities.eu/api/v1/opportunities",
       "ok": true,
       "count": 400,
-      "checkedAt": "2026-12-12T05:48:19+00:00"
+      "checkedAt": "2026-12-12T22:00:02+00:00"
     },
     {
       "name": "Opportunity Desk",
       "url": "https://opportunitydesk.org/feed/",
       "ok": true,
-      "count": 5,
-      "checkedAt": "2026-12-12T05:48:19+00:00"
+      "count": 6,
+      "checkedAt": "2026-12-12T22:00:02+00:00"
     },
     {
       "name": "ScholarshipHunter",
       "url": "https://scholarshiphunter.app/feed.xml",
-      "ok": true,
-      "count": 4,
-      "checkedAt": "2026-12-12T05:48:19+00:00"
+      "ok": false,
+      "count": 0,
+      "checkedAt": "2026-12-12T22:00:02+00:00",
+      "error": "HTTPError"
     },
     {
       "name": "Grants.gov RSS",
       "url": "https://www.grants.gov/rss/GG_NewOppByCategory.xml",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-12T05:48:19+00:00",
+      "checkedAt": "2026-12-12T22:00:02+00:00",
       "error": "ParseError"
     },
     {
@@ -36,17 +37,71 @@
       "url": "https://api.grants.gov/v1/api/search2",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-12T05:48:19+00:00"
+      "checkedAt": "2026-12-12T22:00:02+00:00"
     },
     {
       "name": "ResearchRadar.at",
       "url": "https://researchradar.at/api/v1/grants",
       "ok": true,
       "count": 12,
-      "checkedAt": "2026-12-12T05:48:19+00:00"
+      "checkedAt": "2026-12-12T22:00:02+00:00"
     }
   ],
   "opportunities": [
+    {
+      "id": "opportunity desk:https://opportunitydesk.org/2026/12/12/talents-for-future-program-2027/",
+      "title": "Vienna BioCenter Summer School & the Boehringer Ingelheim Stiftung Talents for Future Program 2027",
+      "type": "Opportunity",
+      "organizer": "Opportunity Desk listing",
+      "url": "https://opportunitydesk.org/2026/12/12/talents-for-future-program-2027/",
+      "summary": "Deadline: January 11, 2027 Applications are open for the Vienna BioCenter Summer School & the Boehringer Ingelheim Stiftung Talents for Future Program 2027. The Talents for Future Program exists because they believe the most promising young scientists aren’t always the ones who’ve had every advantage. Scientific potential is distributed broadly – across countries, institutions, and [...]",
+      "location": null,
+      "minAge": null,
+      "maxAge": null,
+      "eligibleCountries": [],
+      "budgetEur": null,
+      "deadline": "2027-01-11",
+      "source": "Opportunity Desk",
+      "sourceType": "Public API/RSS",
+      "sourceUpdatedAt": "2026-12-12T07:53:29+00:00",
+      "sourceConnector": "Opportunity Desk"
+    },
+    {
+      "id": "opportunity desk:https://opportunitydesk.org/2026/12/12/create-regional-journalist-resilience-training-2027/",
+      "title": "CREATE Regional Journalist Resilience Training 2027",
+      "type": "Opportunity",
+      "organizer": "Opportunity Desk listing",
+      "url": "https://opportunitydesk.org/2026/12/12/create-regional-journalist-resilience-training-2027/",
+      "summary": "Deadline: January 31, 2027 Are you a journalist committed to public interest reporting, human rights, accountability and democracy in Southern Africa? Applications are open for the CREATE Regional Journalist Resilience Training 2027. The CREATE (Capacitating Resilience, Enhancing Accountability and Transforming the Environment) Project invites applications from journalists in South Africa, Zimbabwe, Botswana, Namibia and Eswatini [...]",
+      "location": null,
+      "minAge": null,
+      "maxAge": null,
+      "eligibleCountries": [],
+      "budgetEur": null,
+      "deadline": "2027-01-31",
+      "source": "Opportunity Desk",
+      "sourceType": "Public API/RSS",
+      "sourceUpdatedAt": "2026-12-12T07:05:18+00:00",
+      "sourceConnector": "Opportunity Desk"
+    },
+    {
+      "id": "opportunity desk:https://opportunitydesk.org/2026/12/12/unccd-land-hero-2027-2028/",
+      "title": "United Nations Convention to Combat Desertification (UNCCD) Land Hero 2027-2028 ($1,000 grant)",
+      "type": "Opportunity",
+      "organizer": "Opportunity Desk listing",
+      "url": "https://opportunitydesk.org/2026/12/12/unccd-land-hero-2027-2028/",
+      "summary": "Deadline: January 15, 2027 Applications are open for the UNCCD Land Hero 2027-2028. Are you a young person or part of a youth organization working to restore land, build resilience to drought or make land use more sustainable in your community? The United Nations Convention to Combat Desertification (UNCCD) is seeking its third cohort of [...]",
+      "location": null,
+      "minAge": null,
+      "maxAge": null,
+      "eligibleCountries": [],
+      "budgetEur": null,
+      "deadline": "2027-01-15",
+      "source": "Opportunity Desk",
+      "sourceType": "Public API/RSS",
+      "sourceUpdatedAt": "2026-12-12T06:51:03+00:00",
+      "sourceConnector": "Opportunity Desk"
+    },
     {
       "id": "scholarshiphunter:https://www.academictransfer.com/nl/jobs/366342/postdoc-finite-geometry/",
       "title": "Postdoc Finite Geometry",
@@ -63,7 +118,8 @@
       "source": "ScholarshipHunter",
       "sourceType": "Public API/RSS",
       "sourceUpdatedAt": "2026-12-11T19:34:13+00:00",
-      "sourceConnector": "ScholarshipHunter"
+      "sourceConnector": "ScholarshipHunter",
+      "stale": true
     },
     {
       "id": "scholarshiphunter:https://euraxess.ec.europa.eu/jobs/487014",
@@ -81,7 +137,8 @@
       "source": "ScholarshipHunter",
       "sourceType": "Public API/RSS",
       "sourceUpdatedAt": "2026-12-11T19:34:13+00:00",
-      "sourceConnector": "ScholarshipHunter"
+      "sourceConnector": "ScholarshipHunter",
+      "stale": true
     },
     {
       "id": "scholarshiphunter:https://euraxess.ec.europa.eu/jobs/487011",
@@ -99,7 +156,8 @@
       "source": "ScholarshipHunter",
       "sourceType": "Public API/RSS",
       "sourceUpdatedAt": "2026-12-11T19:34:13+00:00",
-      "sourceConnector": "ScholarshipHunter"
+      "sourceConnector": "ScholarshipHunter",
+      "stale": true
     },
     {
       "id": "scholarshiphunter:https://www.jobs.ac.uk/job/DTY409/phd-studentship-materials-for-extreme-environments-in-next-generation-energy-systems-fusion-and-beyond",
@@ -117,7 +175,8 @@
       "source": "ScholarshipHunter",
       "sourceType": "Public API/RSS",
       "sourceUpdatedAt": "2026-12-11T19:34:13+00:00",
-      "sourceConnector": "ScholarshipHunter"
+      "sourceConnector": "ScholarshipHunter",
+      "stale": true
     },
     {
       "id": "opportunity desk:https://opportunitydesk.org/2026/12/11/un-ohchr-third-youth-human-rights-challenge-2026/",
@@ -171,42 +230,6 @@
       "source": "Opportunity Desk",
       "sourceType": "Public API/RSS",
       "sourceUpdatedAt": "2026-12-11T03:29:21+00:00",
-      "sourceConnector": "Opportunity Desk"
-    },
-    {
-      "id": "opportunity desk:https://opportunitydesk.org/2026/12/10/10-scholarship-opportunities-currently-open-december-10-2026/",
-      "title": "10 Scholarship Opportunities Currently Open – December 10, 2026",
-      "type": "Opportunity",
-      "organizer": "Opportunity Desk listing",
-      "url": "https://opportunitydesk.org/2026/12/10/10-scholarship-opportunities-currently-open-december-10-2026/",
-      "summary": "1. University of Nottingham Developing Solutions Masters Scholarship 2027-2028The University of Nottingham Developing Solutions Masters Scholarship supports international students from Africa, India and selected Commonwealth countries who want to pursue a full-time master’s degree in the United Kingdom and contribute to the development of their home countries. The scholarship covers either 50% or 100% of [...]",
-      "location": null,
-      "minAge": null,
-      "maxAge": null,
-      "eligibleCountries": [],
-      "budgetEur": null,
-      "deadline": null,
-      "source": "Opportunity Desk",
-      "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-10T19:19:01+00:00",
-      "sourceConnector": "Opportunity Desk"
-    },
-    {
-      "id": "opportunity desk:https://opportunitydesk.org/2026/12/10/making-finance-work-for-small-businesses-unlocking-capital-building-resilience-and-driving-growth/",
-      "title": "Making Finance Work for Small Businesses: Unlocking Capital, Building Resilience and Driving Growth",
-      "type": "Opportunity",
-      "organizer": "Opportunity Desk listing",
-      "url": "https://opportunitydesk.org/2026/12/10/making-finance-work-for-small-businesses-unlocking-capital-building-resilience-and-driving-growth/",
-      "summary": "Small businesses are powerful engines of economic growth, job creation, innovation and social mobility. They sustain households, strengthen local economies and create pathways out of poverty. Yet, for many small business owners, particularly those in developing economies, access to appropriate and affordable finance remains one of the most significant barriers to growth. Many entrepreneurs have [...]",
-      "location": null,
-      "minAge": null,
-      "maxAge": null,
-      "eligibleCountries": [],
-      "budgetEur": null,
-      "deadline": null,
-      "source": "Opportunity Desk",
-      "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-10T19:06:53+00:00",
       "sourceConnector": "Opportunity Desk"
     },
     {
