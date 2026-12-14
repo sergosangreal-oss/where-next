@@ -1,34 +1,34 @@
 {
-  "updatedAt": "2026-12-13T13:18:13+00:00",
-  "listingCount": 425,
+  "updatedAt": "2026-12-14T07:47:03+00:00",
+  "listingCount": 421,
   "sources": [
     {
       "name": "European Tech Opportunities",
       "url": "https://techopportunities.eu/api/v1/opportunities",
       "ok": true,
       "count": 400,
-      "checkedAt": "2026-12-13T13:18:13+00:00"
+      "checkedAt": "2026-12-14T07:47:03+00:00"
     },
     {
       "name": "Opportunity Desk",
       "url": "https://opportunitydesk.org/feed/",
       "ok": true,
       "count": 6,
-      "checkedAt": "2026-12-13T13:18:13+00:00"
+      "checkedAt": "2026-12-14T07:47:03+00:00"
     },
     {
       "name": "ScholarshipHunter",
       "url": "https://scholarshiphunter.app/feed.xml",
       "ok": true,
-      "count": 6,
-      "checkedAt": "2026-12-13T13:18:13+00:00"
+      "count": 2,
+      "checkedAt": "2026-12-14T07:47:03+00:00"
     },
     {
       "name": "Grants.gov RSS",
       "url": "https://www.grants.gov/rss/GG_NewOppByCategory.xml",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-13T13:18:13+00:00",
+      "checkedAt": "2026-12-14T07:47:03+00:00",
       "error": "ParseError"
     },
     {
@@ -36,24 +36,24 @@
       "url": "https://api.grants.gov/v1/api/search2",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-13T13:18:13+00:00"
+      "checkedAt": "2026-12-14T07:47:03+00:00"
     },
     {
       "name": "ResearchRadar.at",
       "url": "https://researchradar.at/api/v1/grants",
       "ok": true,
       "count": 12,
-      "checkedAt": "2026-12-13T13:18:13+00:00"
+      "checkedAt": "2026-12-14T07:47:03+00:00"
     }
   ],
   "opportunities": [
     {
-      "id": "scholarshiphunter:https://jobs.sciencecareers.org/jobs/postdoc-fellowship/#browsing",
-      "title": "Postdoc Fellowship",
+      "id": "scholarshiphunter:https://euraxess.ec.europa.eu/jobs/487207",
+      "title": "Postdoctoral Fellow in Computational Astrophysics",
       "type": "Academic opportunity",
       "organizer": "ScholarshipHunter listing",
-      "url": "https://jobs.sciencecareers.org/jobs/postdoc-fellowship/#browsing",
-      "summary": "Postdoc Fellowship 31",
+      "url": "https://euraxess.ec.europa.eu/jobs/487207",
+      "summary": "The Department of Astronomy has about 80 employees and 30 PhD students. The main research areas of the institute are Galaxies, Supernovae, Computational Astrophysics, Solar Physics, and Planet- and Star-formation. The Computational Astrophysics Group (of which this position forms a part of) is also...",
       "location": null,
       "minAge": null,
       "maxAge": null,
@@ -62,16 +62,16 @@
       "deadline": null,
       "source": "ScholarshipHunter",
       "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-12T18:13:50+00:00",
+      "sourceUpdatedAt": "2026-12-13T17:43:47+00:00",
       "sourceConnector": "ScholarshipHunter"
     },
     {
-      "id": "scholarshiphunter:https://euraxess.ec.europa.eu/jobs/487074",
-      "title": "PhD-student in Wood and Bionanocomposites – Process-structure-property relationship of novel biobased composites",
+      "id": "scholarshiphunter:https://euraxess.ec.europa.eu/jobs/487205",
+      "title": "PhD Researcher in Management Accounting and Control",
       "type": "Academic opportunity",
       "organizer": "ScholarshipHunter listing",
-      "url": "https://euraxess.ec.europa.eu/jobs/487074",
-      "summary": "Are you ready to take the next step in your academic journey? As a doctoral student with us, you will work closely with leading researchers in a strong, international research environment, with access to advanced laboratory equipment and solid funding opportunities. You will be offered secure...",
+      "url": "https://euraxess.ec.europa.eu/jobs/487205",
+      "summary": "PhD Researcher in Management Accounting and Control",
       "location": null,
       "minAge": null,
       "maxAge": null,
@@ -80,79 +80,7 @@
       "deadline": null,
       "source": "ScholarshipHunter",
       "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-12T18:13:50+00:00",
-      "sourceConnector": "ScholarshipHunter"
-    },
-    {
-      "id": "scholarshiphunter:https://euraxess.ec.europa.eu/jobs/487077",
-      "title": "PhD student MSCA in chemistry with specialization in battery materials degradation during ultra-fast charging",
-      "type": "Academic opportunity",
-      "organizer": "ScholarshipHunter listing",
-      "url": "https://euraxess.ec.europa.eu/jobs/487077",
-      "summary": "PhD student MSCA in chemistry with specialization in battery materials degradation during ultra-fast charging",
-      "location": null,
-      "minAge": null,
-      "maxAge": null,
-      "eligibleCountries": [],
-      "budgetEur": null,
-      "deadline": null,
-      "source": "ScholarshipHunter",
-      "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-12T18:13:50+00:00",
-      "sourceConnector": "ScholarshipHunter"
-    },
-    {
-      "id": "scholarshiphunter:https://euraxess.ec.europa.eu/jobs/487078",
-      "title": "PhD student MSCA in chemistry with specialization in battery chemomechanical degradation during ultra-fast charging",
-      "type": "Academic opportunity",
-      "organizer": "ScholarshipHunter listing",
-      "url": "https://euraxess.ec.europa.eu/jobs/487078",
-      "summary": "The Department of Chemistry - Ångström conducts research and education in the chemistry field. The department has more than 270 employees and has a turnover of 300 million SEK. At the department's five programs, we conduct very successful research of a high international standard. We have a large...",
-      "location": null,
-      "minAge": null,
-      "maxAge": null,
-      "eligibleCountries": [],
-      "budgetEur": null,
-      "deadline": null,
-      "source": "ScholarshipHunter",
-      "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-12T18:13:50+00:00",
-      "sourceConnector": "ScholarshipHunter"
-    },
-    {
-      "id": "scholarshiphunter:https://jobs.sciencecareers.org/jobs/phd-studentship/#browsing",
-      "title": "PhD Studentship",
-      "type": "Academic opportunity",
-      "organizer": "ScholarshipHunter listing",
-      "url": "https://jobs.sciencecareers.org/jobs/phd-studentship/#browsing",
-      "summary": "PhD Studentship 5",
-      "location": null,
-      "minAge": null,
-      "maxAge": null,
-      "eligibleCountries": [],
-      "budgetEur": null,
-      "deadline": null,
-      "source": "ScholarshipHunter",
-      "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-12T18:13:50+00:00",
-      "sourceConnector": "ScholarshipHunter"
-    },
-    {
-      "id": "scholarshiphunter:https://jobs.sciencecareers.org/jobs/phd-fellowship/#browsing",
-      "title": "PhD Fellowship",
-      "type": "Academic opportunity",
-      "organizer": "ScholarshipHunter listing",
-      "url": "https://jobs.sciencecareers.org/jobs/phd-fellowship/#browsing",
-      "summary": "PhD Fellowship 3",
-      "location": null,
-      "minAge": null,
-      "maxAge": null,
-      "eligibleCountries": [],
-      "budgetEur": null,
-      "deadline": null,
-      "source": "ScholarshipHunter",
-      "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-12T18:13:50+00:00",
+      "sourceUpdatedAt": "2026-12-13T17:43:47+00:00",
       "sourceConnector": "ScholarshipHunter"
     },
     {
