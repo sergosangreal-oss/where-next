@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-13T21:33:45+00:00",
+  "checkedAt": "2026-12-15T01:40:48+00:00",
   "total": 51,
-  "reachable": 39,
+  "reachable": 38,
   "sources": {
     "https://youth.europa.eu/go-abroad_en": {
       "ok": false,
@@ -29,9 +29,9 @@
       "url": "https://www.salto-youth.net/tools/european-training-calendar/"
     },
     "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters": {
-      "ok": false,
-      "status": 429,
-      "error": "HTTP error"
+      "ok": true,
+      "status": 200,
+      "url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
     },
     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-search": {
       "ok": true,
@@ -39,9 +39,9 @@
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-search"
     },
     "https://www.daad.de/en/study-and-research-in-germany/scholarships/": {
-      "ok": true,
-      "status": 200,
-      "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/"
+      "ok": false,
+      "status": 403,
+      "error": "HTTPError"
     },
     "https://campusbourses.campusfrance.org/": {
       "ok": true,
@@ -209,9 +209,9 @@
       "error": "HTTPError"
     },
     "https://www.isdb.org/scholarships": {
-      "ok": true,
-      "status": 200,
-      "url": "https://www.isdb.org/scholarships"
+      "ok": false,
+      "status": null,
+      "error": "URLError"
     },
     "https://www.unesco.org/en/fellowships": {
       "ok": true,
