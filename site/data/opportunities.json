@@ -1,34 +1,34 @@
 {
-  "updatedAt": "2026-12-16T23:58:56+00:00",
-  "listingCount": 422,
+  "updatedAt": "2026-12-17T05:43:28+00:00",
+  "listingCount": 423,
   "sources": [
     {
       "name": "European Tech Opportunities",
       "url": "https://techopportunities.eu/api/v1/opportunities",
       "ok": true,
       "count": 400,
-      "checkedAt": "2026-12-16T23:58:56+00:00"
+      "checkedAt": "2026-12-17T05:43:28+00:00"
     },
     {
       "name": "Opportunity Desk",
       "url": "https://opportunitydesk.org/feed/",
       "ok": true,
-      "count": 5,
-      "checkedAt": "2026-12-16T23:58:56+00:00"
+      "count": 6,
+      "checkedAt": "2026-12-17T05:43:28+00:00"
     },
     {
       "name": "ScholarshipHunter",
       "url": "https://scholarshiphunter.app/feed.xml",
       "ok": true,
       "count": 4,
-      "checkedAt": "2026-12-16T23:58:56+00:00"
+      "checkedAt": "2026-12-17T05:43:28+00:00"
     },
     {
       "name": "Grants.gov RSS",
       "url": "https://www.grants.gov/rss/GG_NewOppByCategory.xml",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-16T23:58:56+00:00",
+      "checkedAt": "2026-12-17T05:43:28+00:00",
       "error": "ParseError"
     },
     {
@@ -36,17 +36,53 @@
       "url": "https://api.grants.gov/v1/api/search2",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-16T23:58:56+00:00"
+      "checkedAt": "2026-12-17T05:43:28+00:00"
     },
     {
       "name": "ResearchRadar.at",
       "url": "https://researchradar.at/api/v1/grants",
       "ok": true,
       "count": 12,
-      "checkedAt": "2026-12-16T23:58:56+00:00"
+      "checkedAt": "2026-12-17T05:43:28+00:00"
     }
   ],
   "opportunities": [
+    {
+      "id": "opportunity desk:https://opportunitydesk.org/2026/12/17/endowment-fellowship-2027/",
+      "title": "Endowment Fellowship 2027 at the GIGA Institute for Latin American Studies",
+      "type": "Opportunity",
+      "organizer": "Opportunity Desk listing",
+      "url": "https://opportunitydesk.org/2026/12/17/endowment-fellowship-2027/",
+      "summary": "Deadline: January 15, 2027 Applications are open for the Endowment Fellowship 2027 at the GIGA Institute for Latin American Studies. The fellowship enables researchers based outside of Europe with a PhD in the social sciences and a current research project within Latin American politics to share their research and interact with the Institute for Latin [...]",
+      "location": null,
+      "minAge": null,
+      "maxAge": null,
+      "eligibleCountries": [],
+      "budgetEur": null,
+      "deadline": "2027-01-15",
+      "source": "Opportunity Desk",
+      "sourceType": "Public API/RSS",
+      "sourceUpdatedAt": "2026-12-17T05:39:02+00:00",
+      "sourceConnector": "Opportunity Desk"
+    },
+    {
+      "id": "opportunity desk:https://opportunitydesk.org/2026/12/17/irts-summer-fellowship-program-2027/",
+      "title": "IRTS Summer Fellowship Program 2027 (Funded to NYC)",
+      "type": "Opportunity",
+      "organizer": "Opportunity Desk listing",
+      "url": "https://opportunitydesk.org/2026/12/17/irts-summer-fellowship-program-2027/",
+      "summary": "Deadline: January 15, 2027 Applications are open for the IRTS Summer Fellowship Program 2027. The IRTS Summer Fellowship Program is a 9-week all-expense-paid experience that allows participants to gain a comprehensive understanding of the media industry, enhance their professional skills and develop their network, all while interning at a top media company in NYC. The [...]",
+      "location": null,
+      "minAge": null,
+      "maxAge": null,
+      "eligibleCountries": [],
+      "budgetEur": null,
+      "deadline": "2027-01-15",
+      "source": "Opportunity Desk",
+      "sourceType": "Public API/RSS",
+      "sourceUpdatedAt": "2026-12-17T05:01:58+00:00",
+      "sourceConnector": "Opportunity Desk"
+    },
     {
       "id": "scholarshiphunter:https://careers.tudelft.nl/job/Delft-Postdoc-Distributed-Spaceborne-Radar-Mission-Design-2628-CD/1380310857/",
       "title": "Postdoc Distributed Spaceborne Radar Mission Design",
@@ -189,24 +225,6 @@
       "source": "Opportunity Desk",
       "sourceType": "Public API/RSS",
       "sourceUpdatedAt": "2026-12-16T02:51:00+00:00",
-      "sourceConnector": "Opportunity Desk"
-    },
-    {
-      "id": "opportunity desk:https://opportunitydesk.org/2026/12/16/dot-rwanda-youth-leadership-program-2027-2028/",
-      "title": "Digital Opportunity Trust (DOT) Rwanda Youth Leadership Program 2027-2028",
-      "type": "Opportunity",
-      "organizer": "Opportunity Desk listing",
-      "url": "https://opportunitydesk.org/2026/12/16/dot-rwanda-youth-leadership-program-2027-2028/",
-      "summary": "Deadline: December 28, 2026 Are you a passionate young leader committed to community empowerment and digital inclusion? Join the Movement! Digital Opportunity Trust (DOT) Rwanda, under the Digital Skills for Employability (DSE) program, in partnership with the Mastercard Foundation, is proud to announce that applications are now open for the Youth Leadership Program 2027-2028. The [...]",
-      "location": null,
-      "minAge": null,
-      "maxAge": null,
-      "eligibleCountries": [],
-      "budgetEur": null,
-      "deadline": "2026-12-28",
-      "source": "Opportunity Desk",
-      "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-16T02:33:13+00:00",
       "sourceConnector": "Opportunity Desk"
     },
     {
