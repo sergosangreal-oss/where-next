@@ -1,35 +1,34 @@
 {
-  "updatedAt": "2026-12-18T21:53:46+00:00",
-  "listingCount": 424,
+  "updatedAt": "2026-12-19T05:00:20+00:00",
+  "listingCount": 423,
   "sources": [
     {
       "name": "European Tech Opportunities",
       "url": "https://techopportunities.eu/api/v1/opportunities",
       "ok": true,
       "count": 400,
-      "checkedAt": "2026-12-18T21:53:46+00:00"
+      "checkedAt": "2026-12-19T05:00:20+00:00"
     },
     {
       "name": "Opportunity Desk",
       "url": "https://opportunitydesk.org/feed/",
-      "ok": false,
-      "count": 0,
-      "checkedAt": "2026-12-18T21:53:46+00:00",
-      "error": "TimeoutError"
+      "ok": true,
+      "count": 5,
+      "checkedAt": "2026-12-19T05:00:20+00:00"
     },
     {
       "name": "ScholarshipHunter",
       "url": "https://scholarshiphunter.app/feed.xml",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-12-18T21:53:46+00:00"
+      "checkedAt": "2026-12-19T05:00:20+00:00"
     },
     {
       "name": "Grants.gov RSS",
       "url": "https://www.grants.gov/rss/GG_NewOppByCategory.xml",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-18T21:53:46+00:00",
+      "checkedAt": "2026-12-19T05:00:20+00:00",
       "error": "ParseError"
     },
     {
@@ -37,14 +36,14 @@
       "url": "https://api.grants.gov/v1/api/search2",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-18T21:53:46+00:00"
+      "checkedAt": "2026-12-19T05:00:20+00:00"
     },
     {
       "name": "ResearchRadar.at",
       "url": "https://researchradar.at/api/v1/grants",
       "ok": true,
       "count": 12,
-      "checkedAt": "2026-12-18T21:53:46+00:00"
+      "checkedAt": "2026-12-19T05:00:20+00:00"
     }
   ],
   "opportunities": [
@@ -154,8 +153,7 @@
       "source": "Opportunity Desk",
       "sourceType": "Public API/RSS",
       "sourceUpdatedAt": "2026-12-18T08:53:01+00:00",
-      "sourceConnector": "Opportunity Desk",
-      "stale": true
+      "sourceConnector": "Opportunity Desk"
     },
     {
       "id": "opportunity desk:https://opportunitydesk.org/2026/12/18/unesco-unevoc-global-awards-for-innovation-in-tvet-2027/",
@@ -173,8 +171,7 @@
       "source": "Opportunity Desk",
       "sourceType": "Public API/RSS",
       "sourceUpdatedAt": "2026-12-18T08:38:18+00:00",
-      "sourceConnector": "Opportunity Desk",
-      "stale": true
+      "sourceConnector": "Opportunity Desk"
     },
     {
       "id": "opportunity desk:https://opportunitydesk.org/2026/12/18/aila-international-fellowship-2027/",
@@ -192,8 +189,7 @@
       "source": "Opportunity Desk",
       "sourceType": "Public API/RSS",
       "sourceUpdatedAt": "2026-12-18T08:13:55+00:00",
-      "sourceConnector": "Opportunity Desk",
-      "stale": true
+      "sourceConnector": "Opportunity Desk"
     },
     {
       "id": "opportunity desk:https://opportunitydesk.org/2026/12/18/coasted-code-stem-educators-fellowship-2027/",
@@ -211,27 +207,7 @@
       "source": "Opportunity Desk",
       "sourceType": "Public API/RSS",
       "sourceUpdatedAt": "2026-12-18T06:58:00+00:00",
-      "sourceConnector": "Opportunity Desk",
-      "stale": true
-    },
-    {
-      "id": "opportunity desk:https://opportunitydesk.org/2026/12/17/aim-safety-fellowship-2027/",
-      "title": "AIM Safety Fellowship 2027",
-      "type": "Opportunity",
-      "organizer": "Opportunity Desk listing",
-      "url": "https://opportunitydesk.org/2026/12/17/aim-safety-fellowship-2027/",
-      "summary": "Deadline: December 18, 2026 Applications are open for the AIM Safety Fellowship 2027. This 3-month research program offers the opportunity to work alongside AI researchers and contribute to AI safety and security research. AIM Intelligence studies how AI systems fail and builds tools to improve their safety. Stinger tests for vulnerabilities, while Starfort monitors risks [...]",
-      "location": null,
-      "minAge": null,
-      "maxAge": null,
-      "eligibleCountries": [],
-      "budgetEur": null,
-      "deadline": "2026-12-18",
-      "source": "Opportunity Desk",
-      "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-17T09:58:43+00:00",
-      "sourceConnector": "Opportunity Desk",
-      "stale": true
+      "sourceConnector": "Opportunity Desk"
     },
     {
       "id": "opportunity desk:https://opportunitydesk.org/2026/12/17/funded-traineeship-for-young-graduates-at-the-eu-delegation-to-uruguay/",
@@ -249,8 +225,7 @@
       "source": "Opportunity Desk",
       "sourceType": "Public API/RSS",
       "sourceUpdatedAt": "2026-12-17T06:13:09+00:00",
-      "sourceConnector": "Opportunity Desk",
-      "stale": true
+      "sourceConnector": "Opportunity Desk"
     },
     {
       "id": "eto:4495397780",
