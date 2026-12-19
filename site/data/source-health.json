@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-18T12:43:56+00:00",
+  "checkedAt": "2026-12-19T12:04:46+00:00",
   "total": 51,
-  "reachable": 40,
+  "reachable": 39,
   "sources": {
     "https://youth.europa.eu/go-abroad_en": {
       "ok": true,
@@ -39,9 +39,9 @@
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-search"
     },
     "https://www.daad.de/en/study-and-research-in-germany/scholarships/": {
-      "ok": true,
-      "status": 200,
-      "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/"
+      "ok": false,
+      "status": 503,
+      "error": "HTTP error"
     },
     "https://campusbourses.campusfrance.org/": {
       "ok": true,
@@ -104,9 +104,9 @@
       "url": "https://www.jasso.go.jp/en/ryugaku/scholarship_j/"
     },
     "https://studyinkorea.go.kr/ko/plan/scholarship.do?tab=gks-tab1": {
-      "ok": true,
-      "status": 200,
-      "url": "https://studyinkorea.go.kr/ko/plan/scholarship.do?tab=gks-tab1"
+      "ok": false,
+      "status": null,
+      "error": "URLError"
     },
     "https://www.campuschina.org/": {
       "ok": false,
@@ -129,9 +129,9 @@
       "url": "https://a2ascholarships.iccr.gov.in/"
     },
     "https://studyinindia.gov.in/": {
-      "ok": false,
-      "status": null,
-      "error": "URLError"
+      "ok": true,
+      "status": 200,
+      "url": "https://studyinindia.gov.in/"
     },
     "https://www.dfat.gov.au/people-to-people/australia-awards": {
       "ok": false,
