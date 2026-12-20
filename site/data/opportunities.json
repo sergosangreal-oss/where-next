@@ -1,34 +1,34 @@
 {
-  "updatedAt": "2026-12-20T12:02:40+00:00",
-  "listingCount": 424,
+  "updatedAt": "2026-12-20T17:15:08+00:00",
+  "listingCount": 425,
   "sources": [
     {
       "name": "European Tech Opportunities",
       "url": "https://techopportunities.eu/api/v1/opportunities",
       "ok": true,
       "count": 400,
-      "checkedAt": "2026-12-20T12:02:40+00:00"
+      "checkedAt": "2026-12-20T17:15:08+00:00"
     },
     {
       "name": "Opportunity Desk",
       "url": "https://opportunitydesk.org/feed/",
       "ok": true,
-      "count": 5,
-      "checkedAt": "2026-12-20T12:02:40+00:00"
+      "count": 6,
+      "checkedAt": "2026-12-20T17:15:08+00:00"
     },
     {
       "name": "ScholarshipHunter",
       "url": "https://scholarshiphunter.app/feed.xml",
       "ok": true,
       "count": 6,
-      "checkedAt": "2026-12-20T12:02:40+00:00"
+      "checkedAt": "2026-12-20T17:15:08+00:00"
     },
     {
       "name": "Grants.gov RSS",
       "url": "https://www.grants.gov/rss/GG_NewOppByCategory.xml",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-20T12:02:40+00:00",
+      "checkedAt": "2026-12-20T17:15:08+00:00",
       "error": "ParseError"
     },
     {
@@ -36,17 +36,53 @@
       "url": "https://api.grants.gov/v1/api/search2",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-20T12:02:40+00:00"
+      "checkedAt": "2026-12-20T17:15:08+00:00"
     },
     {
       "name": "ResearchRadar.at",
       "url": "https://researchradar.at/api/v1/grants",
       "ok": true,
       "count": 12,
-      "checkedAt": "2026-12-20T12:02:40+00:00"
+      "checkedAt": "2026-12-20T17:15:08+00:00"
     }
   ],
   "opportunities": [
+    {
+      "id": "opportunity desk:https://opportunitydesk.org/2026/12/20/60-masters-phd-scholarships-and-fellowship-opportunities/",
+      "title": "60 Master’s, PhD Scholarships and Fellowship Opportunities Currently Open – December 20, 2026.",
+      "type": "Opportunity",
+      "organizer": "Opportunity Desk listing",
+      "url": "https://opportunitydesk.org/2026/12/20/60-masters-phd-scholarships-and-fellowship-opportunities/",
+      "summary": "1. University of Nottingham Developing Solutions Masters Scholarship 2027-2028The University of Nottingham Developing Solutions Masters Scholarship supports international students from Africa, India and selected Commonwealth countries who want to pursue a full-time master’s degree in the United Kingdom and contribute to the development of their home countries. The scholarship covers either 50% or 100% of [...]",
+      "location": null,
+      "minAge": null,
+      "maxAge": null,
+      "eligibleCountries": [],
+      "budgetEur": null,
+      "deadline": null,
+      "source": "Opportunity Desk",
+      "sourceType": "Public API/RSS",
+      "sourceUpdatedAt": "2026-12-20T16:01:02+00:00",
+      "sourceConnector": "Opportunity Desk"
+    },
+    {
+      "id": "opportunity desk:https://opportunitydesk.org/2026/12/20/what-a-masters-year-really-gives-you/",
+      "title": "What a Master’s Year Really Gives You",
+      "type": "Opportunity",
+      "organizer": "Opportunity Desk listing",
+      "url": "https://opportunitydesk.org/2026/12/20/what-a-masters-year-really-gives-you/",
+      "summary": "Before I walked across the stage at McEwan Hall on 23 November, I had opened 17 scholarship rejection emails. Surrounded by friends, family and resounding cheers, I could barely remember them. The “Master’s Year” I had spoken about for so long was one I had finally lived. Looking back, I realise that the experiences that [...]",
+      "location": null,
+      "minAge": null,
+      "maxAge": null,
+      "eligibleCountries": [],
+      "budgetEur": null,
+      "deadline": null,
+      "source": "Opportunity Desk",
+      "sourceType": "Public API/RSS",
+      "sourceUpdatedAt": "2026-12-20T13:44:35+00:00",
+      "sourceConnector": "Opportunity Desk"
+    },
     {
       "id": "scholarshiphunter:https://www.academictransfer.com/nl/jobs/366685/postdoc-in-meta-science-project-on-lotteries-in-science-funding/",
       "title": "Postdoc In Meta-science (Project on lotteries in science funding)",
@@ -225,24 +261,6 @@
       "source": "Opportunity Desk",
       "sourceType": "Public API/RSS",
       "sourceUpdatedAt": "2026-12-18T06:58:00+00:00",
-      "sourceConnector": "Opportunity Desk"
-    },
-    {
-      "id": "opportunity desk:https://opportunitydesk.org/2026/12/17/funded-traineeship-for-young-graduates-at-the-eu-delegation-to-uruguay/",
-      "title": "Funded Traineeship for Young Graduates at the EU Delegation to Uruguay",
-      "type": "Opportunity",
-      "organizer": "Opportunity Desk listing",
-      "url": "https://opportunitydesk.org/2026/12/17/funded-traineeship-for-young-graduates-at-the-eu-delegation-to-uruguay/",
-      "summary": "Deadline: January 1, 2027 Are you a young graduate interested in international relations? Are you curious to learn more about work of a diplomatic mission and how the EU Delegation represents EU interests and values in Uruguay? Apply now for the Funded Traineeship for Young Graduates at the EU Delegation to Uruguay. This Traineeship is [...]",
-      "location": null,
-      "minAge": null,
-      "maxAge": null,
-      "eligibleCountries": [],
-      "budgetEur": null,
-      "deadline": "2027-01-01",
-      "source": "Opportunity Desk",
-      "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-17T06:13:09+00:00",
       "sourceConnector": "Opportunity Desk"
     },
     {
