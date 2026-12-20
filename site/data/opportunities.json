@@ -1,34 +1,34 @@
 {
-  "updatedAt": "2026-12-20T04:51:41+00:00",
-  "listingCount": 425,
+  "updatedAt": "2026-12-20T12:02:40+00:00",
+  "listingCount": 424,
   "sources": [
     {
       "name": "European Tech Opportunities",
       "url": "https://techopportunities.eu/api/v1/opportunities",
       "ok": true,
       "count": 400,
-      "checkedAt": "2026-12-20T04:51:41+00:00"
+      "checkedAt": "2026-12-20T12:02:40+00:00"
     },
     {
       "name": "Opportunity Desk",
       "url": "https://opportunitydesk.org/feed/",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-12-20T04:51:41+00:00"
+      "checkedAt": "2026-12-20T12:02:40+00:00"
     },
     {
       "name": "ScholarshipHunter",
       "url": "https://scholarshiphunter.app/feed.xml",
       "ok": true,
-      "count": 7,
-      "checkedAt": "2026-12-20T04:51:41+00:00"
+      "count": 6,
+      "checkedAt": "2026-12-20T12:02:40+00:00"
     },
     {
       "name": "Grants.gov RSS",
       "url": "https://www.grants.gov/rss/GG_NewOppByCategory.xml",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-20T04:51:41+00:00",
+      "checkedAt": "2026-12-20T12:02:40+00:00",
       "error": "ParseError"
     },
     {
@@ -36,17 +36,35 @@
       "url": "https://api.grants.gov/v1/api/search2",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-20T04:51:41+00:00"
+      "checkedAt": "2026-12-20T12:02:40+00:00"
     },
     {
       "name": "ResearchRadar.at",
       "url": "https://researchradar.at/api/v1/grants",
       "ok": true,
       "count": 12,
-      "checkedAt": "2026-12-20T04:51:41+00:00"
+      "checkedAt": "2026-12-20T12:02:40+00:00"
     }
   ],
   "opportunities": [
+    {
+      "id": "scholarshiphunter:https://www.academictransfer.com/nl/jobs/366685/postdoc-in-meta-science-project-on-lotteries-in-science-funding/",
+      "title": "Postdoc In Meta-science (Project on lotteries in science funding)",
+      "type": "Academic opportunity",
+      "organizer": "ScholarshipHunter listing",
+      "url": "https://www.academictransfer.com/nl/jobs/366685/postdoc-in-meta-science-project-on-lotteries-in-science-funding/",
+      "summary": "Posting details available on the source page.",
+      "location": null,
+      "minAge": null,
+      "maxAge": null,
+      "eligibleCountries": [],
+      "budgetEur": null,
+      "deadline": null,
+      "source": "ScholarshipHunter",
+      "sourceType": "Public API/RSS",
+      "sourceUpdatedAt": "2026-12-20T09:23:45+00:00",
+      "sourceConnector": "ScholarshipHunter"
+    },
     {
       "id": "scholarshiphunter:https://www.academictransfer.com/nl/jobs/366673/postdoc-fabrication-of-strain-tunable-2d-quantum-devices/",
       "title": "Postdoc Fabrication of Strain-Tunable 2D Quantum Devices",
@@ -62,7 +80,7 @@
       "deadline": null,
       "source": "ScholarshipHunter",
       "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-19T09:13:53+00:00",
+      "sourceUpdatedAt": "2026-12-20T09:23:45+00:00",
       "sourceConnector": "ScholarshipHunter"
     },
     {
@@ -80,7 +98,7 @@
       "deadline": null,
       "source": "ScholarshipHunter",
       "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-19T09:13:53+00:00",
+      "sourceUpdatedAt": "2026-12-20T09:23:45+00:00",
       "sourceConnector": "ScholarshipHunter"
     },
     {
@@ -98,15 +116,15 @@
       "deadline": null,
       "source": "ScholarshipHunter",
       "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-19T09:13:53+00:00",
+      "sourceUpdatedAt": "2026-12-20T09:23:45+00:00",
       "sourceConnector": "ScholarshipHunter"
     },
     {
-      "id": "scholarshiphunter:https://www.jobbnorge.no/en/available-jobs/job/313981/phd-research-fellow-in-soft-matter",
-      "title": "PhD Research Fellow in Soft Matter",
+      "id": "scholarshiphunter:https://www.academictransfer.com/nl/jobs/366686/phd-programme-coordinator-graduate-school-perc/",
+      "title": "PhD Programme Coordinator Graduate School PE&RC",
       "type": "Academic opportunity",
       "organizer": "ScholarshipHunter listing",
-      "url": "https://www.jobbnorge.no/en/available-jobs/job/313981/phd-research-fellow-in-soft-matter",
+      "url": "https://www.academictransfer.com/nl/jobs/366686/phd-programme-coordinator-graduate-school-perc/",
       "summary": "Posting details available on the source page.",
       "location": null,
       "minAge": null,
@@ -116,43 +134,7 @@
       "deadline": null,
       "source": "ScholarshipHunter",
       "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-19T09:13:53+00:00",
-      "sourceConnector": "ScholarshipHunter"
-    },
-    {
-      "id": "scholarshiphunter:https://www.academictransfer.com/nl/jobs/366671/phd-position-on-self-healing-energy-aware-non-terrestrial-networks-for-6g/",
-      "title": "PhD Position on Self-healing, energy-aware non-terrestrial networks for 6G",
-      "type": "Academic opportunity",
-      "organizer": "ScholarshipHunter listing",
-      "url": "https://www.academictransfer.com/nl/jobs/366671/phd-position-on-self-healing-energy-aware-non-terrestrial-networks-for-6g/",
-      "summary": "Posting details available on the source page.",
-      "location": null,
-      "minAge": null,
-      "maxAge": null,
-      "eligibleCountries": [],
-      "budgetEur": null,
-      "deadline": null,
-      "source": "ScholarshipHunter",
-      "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-19T09:13:53+00:00",
-      "sourceConnector": "ScholarshipHunter"
-    },
-    {
-      "id": "scholarshiphunter:https://www.jobbnorge.no/en/available-jobs/job/313867/phd-candidate-in-development-of-predictive-models-for-internal-corrosion-risk",
-      "title": "PhD Candidate in Development of Predictive Models for Internal Corrosion Risk (jobbnorge.no)",
-      "type": "Academic opportunity",
-      "organizer": "ScholarshipHunter listing",
-      "url": "https://www.jobbnorge.no/en/available-jobs/job/313867/phd-candidate-in-development-of-predictive-models-for-internal-corrosion-risk",
-      "summary": "Posting details available on the source page.",
-      "location": null,
-      "minAge": null,
-      "maxAge": null,
-      "eligibleCountries": [],
-      "budgetEur": null,
-      "deadline": null,
-      "source": "ScholarshipHunter",
-      "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-19T09:13:53+00:00",
+      "sourceUpdatedAt": "2026-12-20T09:23:45+00:00",
       "sourceConnector": "ScholarshipHunter"
     },
     {
@@ -170,7 +152,7 @@
       "deadline": null,
       "source": "ScholarshipHunter",
       "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-19T09:13:53+00:00",
+      "sourceUpdatedAt": "2026-12-20T09:23:45+00:00",
       "sourceConnector": "ScholarshipHunter"
     },
     {
