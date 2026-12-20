@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T12:04:46+00:00",
+  "checkedAt": "2026-12-20T12:13:55+00:00",
   "total": 51,
   "reachable": 39,
   "sources": {
@@ -40,8 +40,8 @@
     },
     "https://www.daad.de/en/study-and-research-in-germany/scholarships/": {
       "ok": false,
-      "status": 503,
-      "error": "HTTP error"
+      "status": 403,
+      "error": "HTTPError"
     },
     "https://campusbourses.campusfrance.org/": {
       "ok": true,
@@ -104,9 +104,9 @@
       "url": "https://www.jasso.go.jp/en/ryugaku/scholarship_j/"
     },
     "https://studyinkorea.go.kr/ko/plan/scholarship.do?tab=gks-tab1": {
-      "ok": false,
-      "status": null,
-      "error": "URLError"
+      "ok": true,
+      "status": 200,
+      "url": "https://studyinkorea.go.kr/ko/plan/scholarship.do?tab=gks-tab1"
     },
     "https://www.campuschina.org/": {
       "ok": false,
@@ -214,9 +214,9 @@
       "url": "https://www.isdb.org/scholarships"
     },
     "https://www.unesco.org/en/fellowships": {
-      "ok": true,
-      "status": 200,
-      "url": "https://www.unesco.org/en/fellowships"
+      "ok": false,
+      "status": null,
+      "error": "ConnectionResetError"
     },
     "https://www.unicef.org/careers/internships": {
       "ok": true,
