@@ -1,34 +1,35 @@
 {
-  "updatedAt": "2026-12-21T05:26:45+00:00",
-  "listingCount": 425,
+  "updatedAt": "2026-12-21T14:59:33+00:00",
+  "listingCount": 422,
   "sources": [
     {
       "name": "European Tech Opportunities",
       "url": "https://techopportunities.eu/api/v1/opportunities",
       "ok": true,
       "count": 400,
-      "checkedAt": "2026-12-21T05:26:45+00:00"
+      "checkedAt": "2026-12-21T14:59:33+00:00"
     },
     {
       "name": "Opportunity Desk",
       "url": "https://opportunitydesk.org/feed/",
-      "ok": true,
-      "count": 6,
-      "checkedAt": "2026-12-21T05:26:45+00:00"
+      "ok": false,
+      "count": 0,
+      "checkedAt": "2026-12-21T14:59:33+00:00",
+      "error": "TimeoutError"
     },
     {
       "name": "ScholarshipHunter",
       "url": "https://scholarshiphunter.app/feed.xml",
       "ok": true,
-      "count": 6,
-      "checkedAt": "2026-12-21T05:26:45+00:00"
+      "count": 3,
+      "checkedAt": "2026-12-21T14:59:33+00:00"
     },
     {
       "name": "Grants.gov RSS",
       "url": "https://www.grants.gov/rss/GG_NewOppByCategory.xml",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-21T05:26:45+00:00",
+      "checkedAt": "2026-12-21T14:59:33+00:00",
       "error": "ParseError"
     },
     {
@@ -36,17 +37,71 @@
       "url": "https://api.grants.gov/v1/api/search2",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-21T05:26:45+00:00"
+      "checkedAt": "2026-12-21T14:59:33+00:00"
     },
     {
       "name": "ResearchRadar.at",
       "url": "https://researchradar.at/api/v1/grants",
       "ok": true,
       "count": 12,
-      "checkedAt": "2026-12-21T05:26:45+00:00"
+      "checkedAt": "2026-12-21T14:59:33+00:00"
     }
   ],
   "opportunities": [
+    {
+      "id": "scholarshiphunter:https://euraxess.ec.europa.eu/jobs/489083",
+      "title": "Postdoc (f/m/x) at the Johann Radon Institute for Computational and Applied Mathematics - RICAM149PD126",
+      "type": "Academic opportunity",
+      "organizer": "ScholarshipHunter listing",
+      "url": "https://euraxess.ec.europa.eu/jobs/489083",
+      "summary": "Job ID: RICAM149PD126The Austrian Academy of Sciences (OeAW), Austria’s leading non-university research and science institution, is offering a Position asPostdoc (f/m/x) Computational Methods for Partial Differential Equations (full-time, 40 hrs per week)The position is offered for a period of one...",
+      "location": null,
+      "minAge": null,
+      "maxAge": null,
+      "eligibleCountries": [],
+      "budgetEur": null,
+      "deadline": null,
+      "source": "ScholarshipHunter",
+      "sourceType": "Public API/RSS",
+      "sourceUpdatedAt": "2026-12-21T10:35:20+00:00",
+      "sourceConnector": "ScholarshipHunter"
+    },
+    {
+      "id": "scholarshiphunter:https://www.jobs.ac.uk/job/DUA697/phd-studentship-designing-the-future-of-nuclear-graphite-from-advanced-reactor-materials-to-sustainable-waste-management",
+      "title": "PhD Studentship: Designing the Future of Nuclear Graphite: From Advanced Reactor Materials to Sustainable Waste Management",
+      "type": "Academic opportunity",
+      "organizer": "ScholarshipHunter listing",
+      "url": "https://www.jobs.ac.uk/job/DUA697/phd-studentship-designing-the-future-of-nuclear-graphite-from-advanced-reactor-materials-to-sustainable-waste-management",
+      "summary": "Posting details available on the source page.",
+      "location": null,
+      "minAge": null,
+      "maxAge": null,
+      "eligibleCountries": [],
+      "budgetEur": null,
+      "deadline": null,
+      "source": "ScholarshipHunter",
+      "sourceType": "Public API/RSS",
+      "sourceUpdatedAt": "2026-12-21T10:35:20+00:00",
+      "sourceConnector": "ScholarshipHunter"
+    },
+    {
+      "id": "scholarshiphunter:https://www.scholars4dev.com/japan-world-bank-graduate-scholarships-for-development-related-studies/",
+      "title": "Joint Japan World Bank Graduate Scholarship Program",
+      "type": "Academic opportunity",
+      "organizer": "ScholarshipHunter listing",
+      "url": "https://www.scholars4dev.com/japan-world-bank-graduate-scholarships-for-development-related-studies/",
+      "summary": "Posting details available on the source page.",
+      "location": null,
+      "minAge": null,
+      "maxAge": null,
+      "eligibleCountries": [],
+      "budgetEur": null,
+      "deadline": null,
+      "source": "ScholarshipHunter",
+      "sourceType": "Public API/RSS",
+      "sourceUpdatedAt": "2026-12-21T10:35:20+00:00",
+      "sourceConnector": "ScholarshipHunter"
+    },
     {
       "id": "opportunity desk:https://opportunitydesk.org/2026/12/20/60-masters-phd-scholarships-and-fellowship-opportunities/",
       "title": "60 Master’s, PhD Scholarships and Fellowship Opportunities Currently Open – December 20, 2026.",
@@ -63,7 +118,8 @@
       "source": "Opportunity Desk",
       "sourceType": "Public API/RSS",
       "sourceUpdatedAt": "2026-12-20T16:01:02+00:00",
-      "sourceConnector": "Opportunity Desk"
+      "sourceConnector": "Opportunity Desk",
+      "stale": true
     },
     {
       "id": "opportunity desk:https://opportunitydesk.org/2026/12/20/what-a-masters-year-really-gives-you/",
@@ -81,115 +137,8 @@
       "source": "Opportunity Desk",
       "sourceType": "Public API/RSS",
       "sourceUpdatedAt": "2026-12-20T13:44:35+00:00",
-      "sourceConnector": "Opportunity Desk"
-    },
-    {
-      "id": "scholarshiphunter:https://www.academictransfer.com/nl/jobs/366685/postdoc-in-meta-science-project-on-lotteries-in-science-funding/",
-      "title": "Postdoc In Meta-science (Project on lotteries in science funding)",
-      "type": "Academic opportunity",
-      "organizer": "ScholarshipHunter listing",
-      "url": "https://www.academictransfer.com/nl/jobs/366685/postdoc-in-meta-science-project-on-lotteries-in-science-funding/",
-      "summary": "Posting details available on the source page.",
-      "location": null,
-      "minAge": null,
-      "maxAge": null,
-      "eligibleCountries": [],
-      "budgetEur": null,
-      "deadline": null,
-      "source": "ScholarshipHunter",
-      "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-20T09:23:45+00:00",
-      "sourceConnector": "ScholarshipHunter"
-    },
-    {
-      "id": "scholarshiphunter:https://www.academictransfer.com/nl/jobs/366673/postdoc-fabrication-of-strain-tunable-2d-quantum-devices/",
-      "title": "Postdoc Fabrication of Strain-Tunable 2D Quantum Devices",
-      "type": "Academic opportunity",
-      "organizer": "ScholarshipHunter listing",
-      "url": "https://www.academictransfer.com/nl/jobs/366673/postdoc-fabrication-of-strain-tunable-2d-quantum-devices/",
-      "summary": "Posting details available on the source page.",
-      "location": null,
-      "minAge": null,
-      "maxAge": null,
-      "eligibleCountries": [],
-      "budgetEur": null,
-      "deadline": null,
-      "source": "ScholarshipHunter",
-      "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-20T09:23:45+00:00",
-      "sourceConnector": "ScholarshipHunter"
-    },
-    {
-      "id": "scholarshiphunter:https://careers.tudelft.nl/job/Delft-Postdoc-Fabrication-of-Strain-Tunable-2D-Quantum-Devices-2628-CD/1380585557/",
-      "title": "Postdoc Fabrication of Strain-Tunable 2D Quantum Devices",
-      "type": "Academic opportunity",
-      "organizer": "ScholarshipHunter listing",
-      "url": "https://careers.tudelft.nl/job/Delft-Postdoc-Fabrication-of-Strain-Tunable-2D-Quantum-Devices-2628-CD/1380585557/",
-      "summary": "Postdoc Fabrication of Strain-Tunable 2D Quantum Devices",
-      "location": null,
-      "minAge": null,
-      "maxAge": null,
-      "eligibleCountries": [],
-      "budgetEur": null,
-      "deadline": null,
-      "source": "ScholarshipHunter",
-      "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-20T09:23:45+00:00",
-      "sourceConnector": "ScholarshipHunter"
-    },
-    {
-      "id": "scholarshiphunter:https://www.academictransfer.com/nl/jobs/366682/phd-researcher-in-international-and-european-law/",
-      "title": "PhD researcher in International and European Law",
-      "type": "Academic opportunity",
-      "organizer": "ScholarshipHunter listing",
-      "url": "https://www.academictransfer.com/nl/jobs/366682/phd-researcher-in-international-and-european-law/",
-      "summary": "Posting details available on the source page.",
-      "location": null,
-      "minAge": null,
-      "maxAge": null,
-      "eligibleCountries": [],
-      "budgetEur": null,
-      "deadline": null,
-      "source": "ScholarshipHunter",
-      "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-20T09:23:45+00:00",
-      "sourceConnector": "ScholarshipHunter"
-    },
-    {
-      "id": "scholarshiphunter:https://www.academictransfer.com/nl/jobs/366686/phd-programme-coordinator-graduate-school-perc/",
-      "title": "PhD Programme Coordinator Graduate School PE&RC",
-      "type": "Academic opportunity",
-      "organizer": "ScholarshipHunter listing",
-      "url": "https://www.academictransfer.com/nl/jobs/366686/phd-programme-coordinator-graduate-school-perc/",
-      "summary": "Posting details available on the source page.",
-      "location": null,
-      "minAge": null,
-      "maxAge": null,
-      "eligibleCountries": [],
-      "budgetEur": null,
-      "deadline": null,
-      "source": "ScholarshipHunter",
-      "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-20T09:23:45+00:00",
-      "sourceConnector": "ScholarshipHunter"
-    },
-    {
-      "id": "scholarshiphunter:https://www.uef.fi/en/article/doctoral-defence-of-mairi-young-msc-2912027-passive-acoustic-monitoring-reveals-the-hidden-life-of",
-      "title": "Doctoral defence of Mairi Young, MSc, 29.1.2027: Passive acoustic monitoring reveals the hidden life of the Saimaa ringed seal beneath snow and ice",
-      "type": "Academic opportunity",
-      "organizer": "ScholarshipHunter listing",
-      "url": "https://www.uef.fi/en/article/doctoral-defence-of-mairi-young-msc-2912027-passive-acoustic-monitoring-reveals-the-hidden-life-of",
-      "summary": "Doctoral defence of Mairi Young, MSc, 29.1.2027: Passive acoustic monitoring reveals the hidden life of the Saimaa ringed seal beneath snow and ice",
-      "location": null,
-      "minAge": null,
-      "maxAge": null,
-      "eligibleCountries": [],
-      "budgetEur": null,
-      "deadline": null,
-      "source": "ScholarshipHunter",
-      "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-20T09:23:45+00:00",
-      "sourceConnector": "ScholarshipHunter"
+      "sourceConnector": "Opportunity Desk",
+      "stale": true
     },
     {
       "id": "opportunity desk:https://opportunitydesk.org/2026/12/18/wids-scholarship-and-cgai-fellowship-2027/",
@@ -207,7 +156,8 @@
       "source": "Opportunity Desk",
       "sourceType": "Public API/RSS",
       "sourceUpdatedAt": "2026-12-18T08:53:01+00:00",
-      "sourceConnector": "Opportunity Desk"
+      "sourceConnector": "Opportunity Desk",
+      "stale": true
     },
     {
       "id": "opportunity desk:https://opportunitydesk.org/2026/12/18/unesco-unevoc-global-awards-for-innovation-in-tvet-2027/",
@@ -225,7 +175,8 @@
       "source": "Opportunity Desk",
       "sourceType": "Public API/RSS",
       "sourceUpdatedAt": "2026-12-18T08:38:18+00:00",
-      "sourceConnector": "Opportunity Desk"
+      "sourceConnector": "Opportunity Desk",
+      "stale": true
     },
     {
       "id": "opportunity desk:https://opportunitydesk.org/2026/12/18/aila-international-fellowship-2027/",
@@ -243,7 +194,8 @@
       "source": "Opportunity Desk",
       "sourceType": "Public API/RSS",
       "sourceUpdatedAt": "2026-12-18T08:13:55+00:00",
-      "sourceConnector": "Opportunity Desk"
+      "sourceConnector": "Opportunity Desk",
+      "stale": true
     },
     {
       "id": "opportunity desk:https://opportunitydesk.org/2026/12/18/coasted-code-stem-educators-fellowship-2027/",
@@ -261,7 +213,8 @@
       "source": "Opportunity Desk",
       "sourceType": "Public API/RSS",
       "sourceUpdatedAt": "2026-12-18T06:58:00+00:00",
-      "sourceConnector": "Opportunity Desk"
+      "sourceConnector": "Opportunity Desk",
+      "stale": true
     },
     {
       "id": "eto:4495397780",
