@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T13:53:10+00:00",
+  "updatedAt": "2026-12-22T22:58:52+00:00",
   "listingCount": 421,
   "sources": [
     {
@@ -7,14 +7,14 @@
       "url": "https://techopportunities.eu/api/v1/opportunities",
       "ok": true,
       "count": 400,
-      "checkedAt": "2026-12-22T13:53:10+00:00"
+      "checkedAt": "2026-12-22T22:58:52+00:00"
     },
     {
       "name": "Opportunity Desk",
       "url": "https://opportunitydesk.org/feed/",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-22T13:53:10+00:00",
+      "checkedAt": "2026-12-22T22:58:52+00:00",
       "error": "TimeoutError"
     },
     {
@@ -22,14 +22,14 @@
       "url": "https://scholarshiphunter.app/feed.xml",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-22T13:53:10+00:00"
+      "checkedAt": "2026-12-22T22:58:52+00:00"
     },
     {
       "name": "Grants.gov RSS",
       "url": "https://www.grants.gov/rss/GG_NewOppByCategory.xml",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-22T13:53:10+00:00",
+      "checkedAt": "2026-12-22T22:58:52+00:00",
       "error": "ParseError"
     },
     {
@@ -37,14 +37,14 @@
       "url": "https://api.grants.gov/v1/api/search2",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-22T13:53:10+00:00"
+      "checkedAt": "2026-12-22T22:58:52+00:00"
     },
     {
       "name": "ResearchRadar.at",
       "url": "https://researchradar.at/api/v1/grants",
       "ok": true,
       "count": 12,
-      "checkedAt": "2026-12-22T13:53:10+00:00"
+      "checkedAt": "2026-12-22T22:58:52+00:00"
     }
   ],
   "opportunities": [
