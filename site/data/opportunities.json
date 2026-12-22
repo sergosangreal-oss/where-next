@@ -1,34 +1,35 @@
 {
-  "updatedAt": "2026-12-22T00:27:28+00:00",
-  "listingCount": 423,
+  "updatedAt": "2026-12-22T13:53:10+00:00",
+  "listingCount": 421,
   "sources": [
     {
       "name": "European Tech Opportunities",
       "url": "https://techopportunities.eu/api/v1/opportunities",
       "ok": true,
       "count": 400,
-      "checkedAt": "2026-12-22T00:27:28+00:00"
+      "checkedAt": "2026-12-22T13:53:10+00:00"
     },
     {
       "name": "Opportunity Desk",
       "url": "https://opportunitydesk.org/feed/",
-      "ok": true,
-      "count": 7,
-      "checkedAt": "2026-12-22T00:27:28+00:00"
+      "ok": false,
+      "count": 0,
+      "checkedAt": "2026-12-22T13:53:10+00:00",
+      "error": "TimeoutError"
     },
     {
       "name": "ScholarshipHunter",
       "url": "https://scholarshiphunter.app/feed.xml",
       "ok": true,
-      "count": 3,
-      "checkedAt": "2026-12-22T00:27:28+00:00"
+      "count": 2,
+      "checkedAt": "2026-12-22T13:53:10+00:00"
     },
     {
       "name": "Grants.gov RSS",
       "url": "https://www.grants.gov/rss/GG_NewOppByCategory.xml",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-22T00:27:28+00:00",
+      "checkedAt": "2026-12-22T13:53:10+00:00",
       "error": "ParseError"
     },
     {
@@ -36,17 +37,35 @@
       "url": "https://api.grants.gov/v1/api/search2",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-22T00:27:28+00:00"
+      "checkedAt": "2026-12-22T13:53:10+00:00"
     },
     {
       "name": "ResearchRadar.at",
       "url": "https://researchradar.at/api/v1/grants",
       "ok": true,
       "count": 12,
-      "checkedAt": "2026-12-22T00:27:28+00:00"
+      "checkedAt": "2026-12-22T13:53:10+00:00"
     }
   ],
   "opportunities": [
+    {
+      "id": "scholarshiphunter:https://euraxess.ec.europa.eu/jobs/489528",
+      "title": "Postdoctoral Researcher (Ref: Postdoc 2026-20 JRG)",
+      "type": "Academic opportunity",
+      "organizer": "ScholarshipHunter listing",
+      "url": "https://euraxess.ec.europa.eu/jobs/489528",
+      "summary": "The Institute of Chemical Research of Catalonia (ICIQ) is seeking a Postdoctoral Researcher to join the Galán-Mascarós research group. This position will be funded by the project MOF4SAFS, in the framework of a collaboration with Orchestra Scientific S.L.ICIQ is one of the world’s internationally...",
+      "location": null,
+      "minAge": null,
+      "maxAge": null,
+      "eligibleCountries": [],
+      "budgetEur": null,
+      "deadline": null,
+      "source": "ScholarshipHunter",
+      "sourceType": "Public API/RSS",
+      "sourceUpdatedAt": "2026-12-22T10:14:35+00:00",
+      "sourceConnector": "ScholarshipHunter"
+    },
     {
       "id": "opportunity desk:https://opportunitydesk.org/2026/12/21/thriving-girls-fellowship-program-2027/",
       "title": "Thriving Girls Fellowship Program 2027 ($5,000 grant)",
@@ -63,7 +82,8 @@
       "source": "Opportunity Desk",
       "sourceType": "Public API/RSS",
       "sourceUpdatedAt": "2026-12-21T15:48:12+00:00",
-      "sourceConnector": "Opportunity Desk"
+      "sourceConnector": "Opportunity Desk",
+      "stale": true
     },
     {
       "id": "opportunity desk:https://opportunitydesk.org/2026/12/21/public-ai-policy-fellowship-2027/",
@@ -81,61 +101,8 @@
       "source": "Opportunity Desk",
       "sourceType": "Public API/RSS",
       "sourceUpdatedAt": "2026-12-21T15:42:47+00:00",
-      "sourceConnector": "Opportunity Desk"
-    },
-    {
-      "id": "scholarshiphunter:https://euraxess.ec.europa.eu/jobs/489083",
-      "title": "Postdoc (f/m/x) at the Johann Radon Institute for Computational and Applied Mathematics - RICAM149PD126",
-      "type": "Academic opportunity",
-      "organizer": "ScholarshipHunter listing",
-      "url": "https://euraxess.ec.europa.eu/jobs/489083",
-      "summary": "Job ID: RICAM149PD126The Austrian Academy of Sciences (OeAW), Austria’s leading non-university research and science institution, is offering a Position asPostdoc (f/m/x) Computational Methods for Partial Differential Equations (full-time, 40 hrs per week)The position is offered for a period of one...",
-      "location": null,
-      "minAge": null,
-      "maxAge": null,
-      "eligibleCountries": [],
-      "budgetEur": null,
-      "deadline": null,
-      "source": "ScholarshipHunter",
-      "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-21T10:35:20+00:00",
-      "sourceConnector": "ScholarshipHunter"
-    },
-    {
-      "id": "scholarshiphunter:https://www.jobs.ac.uk/job/DUA697/phd-studentship-designing-the-future-of-nuclear-graphite-from-advanced-reactor-materials-to-sustainable-waste-management",
-      "title": "PhD Studentship: Designing the Future of Nuclear Graphite: From Advanced Reactor Materials to Sustainable Waste Management",
-      "type": "Academic opportunity",
-      "organizer": "ScholarshipHunter listing",
-      "url": "https://www.jobs.ac.uk/job/DUA697/phd-studentship-designing-the-future-of-nuclear-graphite-from-advanced-reactor-materials-to-sustainable-waste-management",
-      "summary": "Posting details available on the source page.",
-      "location": null,
-      "minAge": null,
-      "maxAge": null,
-      "eligibleCountries": [],
-      "budgetEur": null,
-      "deadline": null,
-      "source": "ScholarshipHunter",
-      "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-21T10:35:20+00:00",
-      "sourceConnector": "ScholarshipHunter"
-    },
-    {
-      "id": "scholarshiphunter:https://www.scholars4dev.com/japan-world-bank-graduate-scholarships-for-development-related-studies/",
-      "title": "Joint Japan World Bank Graduate Scholarship Program",
-      "type": "Academic opportunity",
-      "organizer": "ScholarshipHunter listing",
-      "url": "https://www.scholars4dev.com/japan-world-bank-graduate-scholarships-for-development-related-studies/",
-      "summary": "Posting details available on the source page.",
-      "location": null,
-      "minAge": null,
-      "maxAge": null,
-      "eligibleCountries": [],
-      "budgetEur": null,
-      "deadline": null,
-      "source": "ScholarshipHunter",
-      "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-21T10:35:20+00:00",
-      "sourceConnector": "ScholarshipHunter"
+      "sourceConnector": "Opportunity Desk",
+      "stale": true
     },
     {
       "id": "opportunity desk:https://opportunitydesk.org/2026/12/21/columbia-sps-cuny-fellowship-2027/",
@@ -153,7 +120,8 @@
       "source": "Opportunity Desk",
       "sourceType": "Public API/RSS",
       "sourceUpdatedAt": "2026-12-21T01:20:00+00:00",
-      "sourceConnector": "Opportunity Desk"
+      "sourceConnector": "Opportunity Desk",
+      "stale": true
     },
     {
       "id": "opportunity desk:https://opportunitydesk.org/2026/12/21/early-career-advisory-group-2027/",
@@ -171,7 +139,8 @@
       "source": "Opportunity Desk",
       "sourceType": "Public API/RSS",
       "sourceUpdatedAt": "2026-12-21T01:20:00+00:00",
-      "sourceConnector": "Opportunity Desk"
+      "sourceConnector": "Opportunity Desk",
+      "stale": true
     },
     {
       "id": "opportunity desk:https://opportunitydesk.org/2026/12/21/jhf-summer-internship-program-2027/",
@@ -189,7 +158,8 @@
       "source": "Opportunity Desk",
       "sourceType": "Public API/RSS",
       "sourceUpdatedAt": "2026-12-21T01:19:00+00:00",
-      "sourceConnector": "Opportunity Desk"
+      "sourceConnector": "Opportunity Desk",
+      "stale": true
     },
     {
       "id": "opportunity desk:https://opportunitydesk.org/2026/12/21/emerson-collective-summer-internship-program-2027/",
@@ -207,7 +177,8 @@
       "source": "Opportunity Desk",
       "sourceType": "Public API/RSS",
       "sourceUpdatedAt": "2026-12-21T01:19:00+00:00",
-      "sourceConnector": "Opportunity Desk"
+      "sourceConnector": "Opportunity Desk",
+      "stale": true
     },
     {
       "id": "opportunity desk:https://opportunitydesk.org/2026/12/20/60-masters-phd-scholarships-and-fellowship-opportunities/",
@@ -225,7 +196,8 @@
       "source": "Opportunity Desk",
       "sourceType": "Public API/RSS",
       "sourceUpdatedAt": "2026-12-20T16:01:02+00:00",
-      "sourceConnector": "Opportunity Desk"
+      "sourceConnector": "Opportunity Desk",
+      "stale": true
     },
     {
       "id": "eto:4495397780",
