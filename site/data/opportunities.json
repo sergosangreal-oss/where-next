@@ -1,35 +1,34 @@
 {
-  "updatedAt": "2026-12-23T13:37:57+00:00",
-  "listingCount": 421,
+  "updatedAt": "2026-12-23T22:51:42+00:00",
+  "listingCount": 423,
   "sources": [
     {
       "name": "European Tech Opportunities",
       "url": "https://techopportunities.eu/api/v1/opportunities",
       "ok": true,
       "count": 400,
-      "checkedAt": "2026-12-23T13:37:57+00:00"
+      "checkedAt": "2026-12-23T22:51:42+00:00"
     },
     {
       "name": "Opportunity Desk",
       "url": "https://opportunitydesk.org/feed/",
-      "ok": false,
-      "count": 0,
-      "checkedAt": "2026-12-23T13:37:57+00:00",
-      "error": "TimeoutError"
+      "ok": true,
+      "count": 7,
+      "checkedAt": "2026-12-23T22:51:42+00:00"
     },
     {
       "name": "ScholarshipHunter",
       "url": "https://scholarshiphunter.app/feed.xml",
       "ok": true,
-      "count": 2,
-      "checkedAt": "2026-12-23T13:37:57+00:00"
+      "count": 3,
+      "checkedAt": "2026-12-23T22:51:42+00:00"
     },
     {
       "name": "Grants.gov RSS",
       "url": "https://www.grants.gov/rss/GG_NewOppByCategory.xml",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-23T13:37:57+00:00",
+      "checkedAt": "2026-12-23T22:51:42+00:00",
       "error": "ParseError"
     },
     {
@@ -37,24 +36,24 @@
       "url": "https://api.grants.gov/v1/api/search2",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-23T13:37:57+00:00"
+      "checkedAt": "2026-12-23T22:51:42+00:00"
     },
     {
       "name": "ResearchRadar.at",
       "url": "https://researchradar.at/api/v1/grants",
       "ok": true,
       "count": 12,
-      "checkedAt": "2026-12-23T13:37:57+00:00"
+      "checkedAt": "2026-12-23T22:51:42+00:00"
     }
   ],
   "opportunities": [
     {
-      "id": "scholarshiphunter:https://euraxess.ec.europa.eu/jobs/489528",
-      "title": "Postdoctoral Researcher (Ref: Postdoc 2026-20 JRG)",
+      "id": "scholarshiphunter:https://euraxess.ec.europa.eu/jobs/489888",
+      "title": "University Assistant (Doctorate/Ph.D.)",
       "type": "Academic opportunity",
       "organizer": "ScholarshipHunter listing",
-      "url": "https://euraxess.ec.europa.eu/jobs/489528",
-      "summary": "The Institute of Chemical Research of Catalonia (ICIQ) is seeking a Postdoctoral Researcher to join the Galán-Mascarós research group. This position will be funded by the project MOF4SAFS, in the framework of a collaboration with Orchestra Scientific S.L.ICIQ is one of the world’s internationally...",
+      "url": "https://euraxess.ec.europa.eu/jobs/489888",
+      "summary": "The world is changing at an ever-faster pace. At the Johannes Kepler University Linz, we work on technologies and the ideas of tomorrow on a daily basis. At the same time, we educate over 27,000 young people to meet the demands of today’s job market. In short, we are Upper Austria’s largest...",
       "location": null,
       "minAge": null,
       "maxAge": null,
@@ -63,7 +62,43 @@
       "deadline": null,
       "source": "ScholarshipHunter",
       "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-22T10:14:35+00:00",
+      "sourceUpdatedAt": "2026-12-23T10:00:25+00:00",
+      "sourceConnector": "ScholarshipHunter"
+    },
+    {
+      "id": "scholarshiphunter:https://www.academictransfer.com/nl/jobs/366768/postdoctoral-researcher-in-logic-and-language/",
+      "title": "Postdoctoral Researcher in Logic and Language",
+      "type": "Academic opportunity",
+      "organizer": "ScholarshipHunter listing",
+      "url": "https://www.academictransfer.com/nl/jobs/366768/postdoctoral-researcher-in-logic-and-language/",
+      "summary": "Postdoctoral Researcher in Logic and Language Are you looking for a challenging position in a interdisciplinary environment? The ILLC currently has a vacant postdoc position on Logic and Language...",
+      "location": null,
+      "minAge": null,
+      "maxAge": null,
+      "eligibleCountries": [],
+      "budgetEur": null,
+      "deadline": null,
+      "source": "ScholarshipHunter",
+      "sourceType": "Public API/RSS",
+      "sourceUpdatedAt": "2026-12-23T10:00:25+00:00",
+      "sourceConnector": "ScholarshipHunter"
+    },
+    {
+      "id": "scholarshiphunter:https://careers.tudelft.nl/job/Delft-Postdoc-High-Performance-Analog-and-Mixed-signal-Integrated-Circuits-2628-CD/1380825057/",
+      "title": "Postdoc High-Performance Analog and Mixed-signal Integrated Circuits",
+      "type": "Academic opportunity",
+      "organizer": "ScholarshipHunter listing",
+      "url": "https://careers.tudelft.nl/job/Delft-Postdoc-High-Performance-Analog-and-Mixed-signal-Integrated-Circuits-2628-CD/1380825057/",
+      "summary": "Postdoc High-Performance Analog and Mixed-signal Integrated Circuits",
+      "location": null,
+      "minAge": null,
+      "maxAge": null,
+      "eligibleCountries": [],
+      "budgetEur": null,
+      "deadline": null,
+      "source": "ScholarshipHunter",
+      "sourceType": "Public API/RSS",
+      "sourceUpdatedAt": "2026-12-23T10:00:25+00:00",
       "sourceConnector": "ScholarshipHunter"
     },
     {
@@ -82,8 +117,7 @@
       "source": "Opportunity Desk",
       "sourceType": "Public API/RSS",
       "sourceUpdatedAt": "2026-12-21T15:48:12+00:00",
-      "sourceConnector": "Opportunity Desk",
-      "stale": true
+      "sourceConnector": "Opportunity Desk"
     },
     {
       "id": "opportunity desk:https://opportunitydesk.org/2026/12/21/public-ai-policy-fellowship-2027/",
@@ -101,8 +135,7 @@
       "source": "Opportunity Desk",
       "sourceType": "Public API/RSS",
       "sourceUpdatedAt": "2026-12-21T15:42:47+00:00",
-      "sourceConnector": "Opportunity Desk",
-      "stale": true
+      "sourceConnector": "Opportunity Desk"
     },
     {
       "id": "opportunity desk:https://opportunitydesk.org/2026/12/21/columbia-sps-cuny-fellowship-2027/",
@@ -120,8 +153,7 @@
       "source": "Opportunity Desk",
       "sourceType": "Public API/RSS",
       "sourceUpdatedAt": "2026-12-21T01:20:00+00:00",
-      "sourceConnector": "Opportunity Desk",
-      "stale": true
+      "sourceConnector": "Opportunity Desk"
     },
     {
       "id": "opportunity desk:https://opportunitydesk.org/2026/12/21/early-career-advisory-group-2027/",
@@ -139,8 +171,7 @@
       "source": "Opportunity Desk",
       "sourceType": "Public API/RSS",
       "sourceUpdatedAt": "2026-12-21T01:20:00+00:00",
-      "sourceConnector": "Opportunity Desk",
-      "stale": true
+      "sourceConnector": "Opportunity Desk"
     },
     {
       "id": "opportunity desk:https://opportunitydesk.org/2026/12/21/jhf-summer-internship-program-2027/",
@@ -158,8 +189,7 @@
       "source": "Opportunity Desk",
       "sourceType": "Public API/RSS",
       "sourceUpdatedAt": "2026-12-21T01:19:00+00:00",
-      "sourceConnector": "Opportunity Desk",
-      "stale": true
+      "sourceConnector": "Opportunity Desk"
     },
     {
       "id": "opportunity desk:https://opportunitydesk.org/2026/12/21/emerson-collective-summer-internship-program-2027/",
@@ -177,8 +207,7 @@
       "source": "Opportunity Desk",
       "sourceType": "Public API/RSS",
       "sourceUpdatedAt": "2026-12-21T01:19:00+00:00",
-      "sourceConnector": "Opportunity Desk",
-      "stale": true
+      "sourceConnector": "Opportunity Desk"
     },
     {
       "id": "opportunity desk:https://opportunitydesk.org/2026/12/20/60-masters-phd-scholarships-and-fellowship-opportunities/",
@@ -196,8 +225,7 @@
       "source": "Opportunity Desk",
       "sourceType": "Public API/RSS",
       "sourceUpdatedAt": "2026-12-20T16:01:02+00:00",
-      "sourceConnector": "Opportunity Desk",
-      "stale": true
+      "sourceConnector": "Opportunity Desk"
     },
     {
       "id": "eto:4495397780",
