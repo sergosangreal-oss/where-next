@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-23T13:47:19+00:00",
+  "checkedAt": "2026-12-24T13:51:52+00:00",
   "total": 51,
-  "reachable": 40,
+  "reachable": 41,
   "sources": {
     "https://youth.europa.eu/go-abroad_en": {
       "ok": true,
@@ -39,9 +39,9 @@
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-search"
     },
     "https://www.daad.de/en/study-and-research-in-germany/scholarships/": {
-      "ok": false,
-      "status": 403,
-      "error": "HTTPError"
+      "ok": true,
+      "status": 200,
+      "url": "https://www.daad-interim.de/de/"
     },
     "https://campusbourses.campusfrance.org/": {
       "ok": true,
@@ -129,9 +129,9 @@
       "url": "https://a2ascholarships.iccr.gov.in/"
     },
     "https://studyinindia.gov.in/": {
-      "ok": true,
-      "status": 200,
-      "url": "https://studyinindia.gov.in/"
+      "ok": false,
+      "status": null,
+      "error": "URLError"
     },
     "https://www.dfat.gov.au/people-to-people/australia-awards": {
       "ok": false,
@@ -154,9 +154,9 @@
       "url": "https://www.mitacs.ca/our-programs/globalink-research-internship-students/"
     },
     "https://www.oas.org/en/scholarships/": {
-      "ok": false,
-      "status": 403,
-      "error": "HTTPError"
+      "ok": true,
+      "status": 200,
+      "url": "https://www.oas.org/en/scholarships/"
     },
     "https://web.icetex.gov.co/becas/becas-para-estudios-en-el-exterior": {
       "ok": false,
@@ -164,9 +164,9 @@
       "error": "URLError"
     },
     "https://anid.cl/concursos/": {
-      "ok": false,
-      "status": 503,
-      "error": "HTTP error"
+      "ok": true,
+      "status": 200,
+      "url": "https://anid.cl/concursos/"
     },
     "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas": {
       "ok": true,
@@ -214,9 +214,9 @@
       "url": "https://www.isdb.org/scholarships"
     },
     "https://www.unesco.org/en/fellowships": {
-      "ok": true,
-      "status": 200,
-      "url": "https://www.unesco.org/en/fellowships"
+      "ok": false,
+      "status": null,
+      "error": "ConnectionResetError"
     },
     "https://www.unicef.org/careers/internships": {
       "ok": true,
