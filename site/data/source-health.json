@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-25T13:45:07+00:00",
+  "checkedAt": "2026-12-26T13:00:36+00:00",
   "total": 51,
-  "reachable": 41,
+  "reachable": 42,
   "sources": {
     "https://youth.europa.eu/go-abroad_en": {
       "ok": true,
@@ -39,9 +39,9 @@
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-search"
     },
     "https://www.daad.de/en/study-and-research-in-germany/scholarships/": {
-      "ok": false,
-      "status": 403,
-      "error": "HTTPError"
+      "ok": true,
+      "status": 200,
+      "url": "https://www.daad-interim.de/de/"
     },
     "https://campusbourses.campusfrance.org/": {
       "ok": true,
