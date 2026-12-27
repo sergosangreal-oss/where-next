@@ -1,34 +1,34 @@
 {
-  "updatedAt": "2026-12-27T05:35:33+00:00",
-  "listingCount": 428,
+  "updatedAt": "2026-12-27T13:04:18+00:00",
+  "listingCount": 423,
   "sources": [
     {
       "name": "European Tech Opportunities",
       "url": "https://techopportunities.eu/api/v1/opportunities",
       "ok": true,
       "count": 400,
-      "checkedAt": "2026-12-27T05:35:33+00:00"
+      "checkedAt": "2026-12-27T13:04:18+00:00"
     },
     {
       "name": "Opportunity Desk",
       "url": "https://opportunitydesk.org/feed/",
       "ok": true,
       "count": 7,
-      "checkedAt": "2026-12-27T05:35:33+00:00"
+      "checkedAt": "2026-12-27T13:04:18+00:00"
     },
     {
       "name": "ScholarshipHunter",
       "url": "https://scholarshiphunter.app/feed.xml",
       "ok": true,
-      "count": 8,
-      "checkedAt": "2026-12-27T05:35:33+00:00"
+      "count": 3,
+      "checkedAt": "2026-12-27T13:04:18+00:00"
     },
     {
       "name": "Grants.gov RSS",
       "url": "https://www.grants.gov/rss/GG_NewOppByCategory.xml",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-27T05:35:33+00:00",
+      "checkedAt": "2026-12-27T13:04:18+00:00",
       "error": "ParseError"
     },
     {
@@ -36,24 +36,24 @@
       "url": "https://api.grants.gov/v1/api/search2",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-27T05:35:33+00:00"
+      "checkedAt": "2026-12-27T13:04:18+00:00"
     },
     {
       "name": "ResearchRadar.at",
       "url": "https://researchradar.at/api/v1/grants",
       "ok": true,
       "count": 12,
-      "checkedAt": "2026-12-27T05:35:33+00:00"
+      "checkedAt": "2026-12-27T13:04:18+00:00"
     }
   ],
   "opportunities": [
     {
-      "id": "scholarshiphunter:https://euraxess.ec.europa.eu/jobs/490443",
-      "title": "Postdoc: How Plant RLCKs Translate Effector Recognition into Resistance",
+      "id": "scholarshiphunter:https://careers.peopleclick.com/careerscp/client_mit/external/jobDetails/jobDetail.html?jobPostId=35473&localeCode=en-us",
+      "title": "Senior Administrative Assistant, Custodial Services",
       "type": "Academic opportunity",
       "organizer": "ScholarshipHunter listing",
-      "url": "https://euraxess.ec.europa.eu/jobs/490443",
-      "summary": "Posting details available on the source page.",
+      "url": "https://careers.peopleclick.com/careerscp/client_mit/external/jobDetails/jobDetail.html?jobPostId=35473&localeCode=en-us",
+      "summary": "SENIOR ADMINISTRATIVE ASSISTANT, CUSTODIAL SERVICES, Department of Facilities, to perform complex and diverse administrative duties in support of the Manager, Assistant Manager, senior supervisors, quality-control supervisor, and custodial supervisors; coordinate a high volume of custodial service requests for academic, administrative, student, and Institute-wide events; maintain work-or...",
       "location": null,
       "minAge": null,
       "maxAge": null,
@@ -62,16 +62,16 @@
       "deadline": null,
       "source": "ScholarshipHunter",
       "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-25T10:33:53+00:00",
+      "sourceUpdatedAt": "2026-12-26T09:59:41+00:00",
       "sourceConnector": "ScholarshipHunter"
     },
     {
-      "id": "scholarshiphunter:https://www.academictransfer.com/nl/jobs/366815/postdoc-psychologie-resilience-programma-van-het-amalia-kinderspiercentrum/",
-      "title": "Postdoc psychologie – RESILIENCE programma van het Amalia kinderspiercentrum",
+      "id": "scholarshiphunter:https://careers.tudelft.nl/job/Delft-Postdoc-Combinatorics-2628-CD/1378706057/",
+      "title": "Postdoc Combinatorics",
       "type": "Academic opportunity",
       "organizer": "ScholarshipHunter listing",
-      "url": "https://www.academictransfer.com/nl/jobs/366815/postdoc-psychologie-resilience-programma-van-het-amalia-kinderspiercentrum/",
-      "summary": "Postdoc psychologie – RESILIENCE programma van het Amalia kinderspiercentrum Functie Op dit moment zijn er meerdere kleinere onderzoeksprojecten gestart. We zijn op zoek naar een postdoc die de...",
+      "url": "https://careers.tudelft.nl/job/Delft-Postdoc-Combinatorics-2628-CD/1378706057/",
+      "summary": "Postdoc Combinatorics",
       "location": null,
       "minAge": null,
       "maxAge": null,
@@ -80,16 +80,16 @@
       "deadline": null,
       "source": "ScholarshipHunter",
       "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-25T10:33:53+00:00",
+      "sourceUpdatedAt": "2026-12-26T09:59:41+00:00",
       "sourceConnector": "ScholarshipHunter"
     },
     {
-      "id": "scholarshiphunter:https://euraxess.ec.europa.eu/jobs/490446",
-      "title": "Postdoc in space law and policy at the International Institute of Air and Space Law (0,8fte)",
+      "id": "scholarshiphunter:https://careers.tudelft.nl/job/Delft-PhD-Position-Analysis-of-Partial-Differential-Equations-2628-CD/1378702257/",
+      "title": "PhD Position Analysis of Partial Differential Equations",
       "type": "Academic opportunity",
       "organizer": "ScholarshipHunter listing",
-      "url": "https://euraxess.ec.europa.eu/jobs/490446",
-      "summary": "The IIASL is hiring a postdoc for the project ‘Resident Space Object Tracking for Fusion, Inference, and Characterisation’ (RSO Traffic), under a grant from the Dutch National Research Council (NWO) in the field of ‘Robust and resilient space infrastructure for a secure Netherlands’, which will be...",
+      "url": "https://careers.tudelft.nl/job/Delft-PhD-Position-Analysis-of-Partial-Differential-Equations-2628-CD/1378702257/",
+      "summary": "PhD Position Analysis of Partial Differential Equations",
       "location": null,
       "minAge": null,
       "maxAge": null,
@@ -98,97 +98,7 @@
       "deadline": null,
       "source": "ScholarshipHunter",
       "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-25T10:33:53+00:00",
-      "sourceConnector": "ScholarshipHunter"
-    },
-    {
-      "id": "scholarshiphunter:https://euraxess.ec.europa.eu/jobs/490445",
-      "title": "Postdoc in AI-Driven Catalyst Discovery for Ammonia Synthesis (F/M/X)",
-      "type": "Academic opportunity",
-      "organizer": "ScholarshipHunter listing",
-      "url": "https://euraxess.ec.europa.eu/jobs/490445",
-      "summary": "a computational materials researcher or chemist with expertise in computational catalysis and machine learning, and a strong interest in agentic AI.A postdoc position is available in the Autonomous Energy Materials Discovery (AMD) group within the Chemical Energy Department at DIFFER. AMD combines...",
-      "location": null,
-      "minAge": null,
-      "maxAge": null,
-      "eligibleCountries": [],
-      "budgetEur": null,
-      "deadline": null,
-      "source": "ScholarshipHunter",
-      "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-25T10:33:53+00:00",
-      "sourceConnector": "ScholarshipHunter"
-    },
-    {
-      "id": "scholarshiphunter:https://euraxess.ec.europa.eu/jobs/490444",
-      "title": "Postdoc Higher Education Reform for the Energy Transition in Laos",
-      "type": "Academic opportunity",
-      "organizer": "ScholarshipHunter listing",
-      "url": "https://euraxess.ec.europa.eu/jobs/490444",
-      "summary": "Posting details available on the source page.",
-      "location": null,
-      "minAge": null,
-      "maxAge": null,
-      "eligibleCountries": [],
-      "budgetEur": null,
-      "deadline": null,
-      "source": "ScholarshipHunter",
-      "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-25T10:33:53+00:00",
-      "sourceConnector": "ScholarshipHunter"
-    },
-    {
-      "id": "scholarshiphunter:https://euraxess.ec.europa.eu/jobs/490440",
-      "title": "PhD-candidate in Translational Prostate Cancer Biology",
-      "type": "Academic opportunity",
-      "organizer": "ScholarshipHunter listing",
-      "url": "https://euraxess.ec.europa.eu/jobs/490440",
-      "summary": "Are you passionate about cancer research and curious about how prostate cancer cells and their microenvironment adapt to treatment? Come and join us to combine hands-on laboratory research with patient-derived material and clinical data in translational research. As a team, we are eager to supervise...",
-      "location": null,
-      "minAge": null,
-      "maxAge": null,
-      "eligibleCountries": [],
-      "budgetEur": null,
-      "deadline": null,
-      "source": "ScholarshipHunter",
-      "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-25T10:33:53+00:00",
-      "sourceConnector": "ScholarshipHunter"
-    },
-    {
-      "id": "scholarshiphunter:https://www.academictransfer.com/nl/jobs/366818/phd-in-the-physics-of-flowing-soft-glassy-materials/",
-      "title": "PhD in the Physics of Flowing Soft Glassy Materials",
-      "type": "Academic opportunity",
-      "organizer": "ScholarshipHunter listing",
-      "url": "https://www.academictransfer.com/nl/jobs/366818/phd-in-the-physics-of-flowing-soft-glassy-materials/",
-      "summary": "Posting details available on the source page.",
-      "location": null,
-      "minAge": null,
-      "maxAge": null,
-      "eligibleCountries": [],
-      "budgetEur": null,
-      "deadline": null,
-      "source": "ScholarshipHunter",
-      "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-25T10:33:53+00:00",
-      "sourceConnector": "ScholarshipHunter"
-    },
-    {
-      "id": "scholarshiphunter:https://euraxess.ec.europa.eu/jobs/490442",
-      "title": "PhD in novel prokaryotic immune system",
-      "type": "Academic opportunity",
-      "organizer": "ScholarshipHunter listing",
-      "url": "https://euraxess.ec.europa.eu/jobs/490442",
-      "summary": "PhD in novel prokaryotic immune system",
-      "location": null,
-      "minAge": null,
-      "maxAge": null,
-      "eligibleCountries": [],
-      "budgetEur": null,
-      "deadline": null,
-      "source": "ScholarshipHunter",
-      "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-25T10:33:53+00:00",
+      "sourceUpdatedAt": "2026-12-26T09:59:41+00:00",
       "sourceConnector": "ScholarshipHunter"
     },
     {
