@@ -1,34 +1,34 @@
 {
-  "updatedAt": "2026-12-27T13:04:18+00:00",
-  "listingCount": 423,
+  "updatedAt": "2026-12-27T22:09:52+00:00",
+  "listingCount": 428,
   "sources": [
     {
       "name": "European Tech Opportunities",
       "url": "https://techopportunities.eu/api/v1/opportunities",
       "ok": true,
       "count": 400,
-      "checkedAt": "2026-12-27T13:04:18+00:00"
+      "checkedAt": "2026-12-27T22:09:52+00:00"
     },
     {
       "name": "Opportunity Desk",
       "url": "https://opportunitydesk.org/feed/",
       "ok": true,
       "count": 7,
-      "checkedAt": "2026-12-27T13:04:18+00:00"
+      "checkedAt": "2026-12-27T22:09:52+00:00"
     },
     {
       "name": "ScholarshipHunter",
       "url": "https://scholarshiphunter.app/feed.xml",
       "ok": true,
-      "count": 3,
-      "checkedAt": "2026-12-27T13:04:18+00:00"
+      "count": 8,
+      "checkedAt": "2026-12-27T22:09:52+00:00"
     },
     {
       "name": "Grants.gov RSS",
       "url": "https://www.grants.gov/rss/GG_NewOppByCategory.xml",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-27T13:04:18+00:00",
+      "checkedAt": "2026-12-27T22:09:52+00:00",
       "error": "ParseError"
     },
     {
@@ -36,24 +36,24 @@
       "url": "https://api.grants.gov/v1/api/search2",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-27T13:04:18+00:00"
+      "checkedAt": "2026-12-27T22:09:52+00:00"
     },
     {
       "name": "ResearchRadar.at",
       "url": "https://researchradar.at/api/v1/grants",
       "ok": true,
       "count": 12,
-      "checkedAt": "2026-12-27T13:04:18+00:00"
+      "checkedAt": "2026-12-27T22:09:52+00:00"
     }
   ],
   "opportunities": [
     {
-      "id": "scholarshiphunter:https://careers.peopleclick.com/careerscp/client_mit/external/jobDetails/jobDetail.html?jobPostId=35473&localeCode=en-us",
-      "title": "Senior Administrative Assistant, Custodial Services",
+      "id": "scholarshiphunter:https://euraxess.ec.europa.eu/jobs/490446",
+      "title": "Postdoc in space law and policy at the International Institute of Air and Space Law (0,8fte)",
       "type": "Academic opportunity",
       "organizer": "ScholarshipHunter listing",
-      "url": "https://careers.peopleclick.com/careerscp/client_mit/external/jobDetails/jobDetail.html?jobPostId=35473&localeCode=en-us",
-      "summary": "SENIOR ADMINISTRATIVE ASSISTANT, CUSTODIAL SERVICES, Department of Facilities, to perform complex and diverse administrative duties in support of the Manager, Assistant Manager, senior supervisors, quality-control supervisor, and custodial supervisors; coordinate a high volume of custodial service requests for academic, administrative, student, and Institute-wide events; maintain work-or...",
+      "url": "https://euraxess.ec.europa.eu/jobs/490446",
+      "summary": "The IIASL is hiring a postdoc for the project ‘Resident Space Object Tracking for Fusion, Inference, and Characterisation’ (RSO Traffic), under a grant from the Dutch National Research Council (NWO) in the field of ‘Robust and resilient space infrastructure for a secure Netherlands’, which will be...",
       "location": null,
       "minAge": null,
       "maxAge": null,
@@ -62,16 +62,16 @@
       "deadline": null,
       "source": "ScholarshipHunter",
       "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-26T09:59:41+00:00",
+      "sourceUpdatedAt": "2026-12-27T10:17:26+00:00",
       "sourceConnector": "ScholarshipHunter"
     },
     {
-      "id": "scholarshiphunter:https://careers.tudelft.nl/job/Delft-Postdoc-Combinatorics-2628-CD/1378706057/",
-      "title": "Postdoc Combinatorics",
+      "id": "scholarshiphunter:https://euraxess.ec.europa.eu/jobs/490445",
+      "title": "Postdoc in AI-Driven Catalyst Discovery for Ammonia Synthesis (F/M/X)",
       "type": "Academic opportunity",
       "organizer": "ScholarshipHunter listing",
-      "url": "https://careers.tudelft.nl/job/Delft-Postdoc-Combinatorics-2628-CD/1378706057/",
-      "summary": "Postdoc Combinatorics",
+      "url": "https://euraxess.ec.europa.eu/jobs/490445",
+      "summary": "a computational materials researcher or chemist with expertise in computational catalysis and machine learning, and a strong interest in agentic AI.A postdoc position is available in the Autonomous Energy Materials Discovery (AMD) group within the Chemical Energy Department at DIFFER. AMD combines...",
       "location": null,
       "minAge": null,
       "maxAge": null,
@@ -80,16 +80,16 @@
       "deadline": null,
       "source": "ScholarshipHunter",
       "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-26T09:59:41+00:00",
+      "sourceUpdatedAt": "2026-12-27T10:17:26+00:00",
       "sourceConnector": "ScholarshipHunter"
     },
     {
-      "id": "scholarshiphunter:https://careers.tudelft.nl/job/Delft-PhD-Position-Analysis-of-Partial-Differential-Equations-2628-CD/1378702257/",
-      "title": "PhD Position Analysis of Partial Differential Equations",
+      "id": "scholarshiphunter:https://euraxess.ec.europa.eu/jobs/490444",
+      "title": "Postdoc Higher Education Reform for the Energy Transition in Laos",
       "type": "Academic opportunity",
       "organizer": "ScholarshipHunter listing",
-      "url": "https://careers.tudelft.nl/job/Delft-PhD-Position-Analysis-of-Partial-Differential-Equations-2628-CD/1378702257/",
-      "summary": "PhD Position Analysis of Partial Differential Equations",
+      "url": "https://euraxess.ec.europa.eu/jobs/490444",
+      "summary": "Are you passionate about research with concrete impact? Explore with Lao and European partners how higher education can better connect with the energy sector in Laos. Engage in fieldwork, stakeholder and policy analysis, and comparative research, leading to pathways for change in Laos.The...",
       "location": null,
       "minAge": null,
       "maxAge": null,
@@ -98,7 +98,97 @@
       "deadline": null,
       "source": "ScholarshipHunter",
       "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-26T09:59:41+00:00",
+      "sourceUpdatedAt": "2026-12-27T10:17:26+00:00",
+      "sourceConnector": "ScholarshipHunter"
+    },
+    {
+      "id": "scholarshiphunter:https://careers.tudelft.nl/job/Delft-Postdoc-Fellowships-European-Synthetic-Cell-Initiative-%28SynCell-nExUs-programme%29-2628-CD/1376285757/",
+      "title": "Postdoc Fellowships European Synthetic Cell Initiative (SynCell-nExUs programme)",
+      "type": "Academic opportunity",
+      "organizer": "ScholarshipHunter listing",
+      "url": "https://careers.tudelft.nl/job/Delft-Postdoc-Fellowships-European-Synthetic-Cell-Initiative-%28SynCell-nExUs-programme%29-2628-CD/1376285757/",
+      "summary": "Posting details available on the source page.",
+      "location": null,
+      "minAge": null,
+      "maxAge": null,
+      "eligibleCountries": [],
+      "budgetEur": null,
+      "deadline": null,
+      "source": "ScholarshipHunter",
+      "sourceType": "Public API/RSS",
+      "sourceUpdatedAt": "2026-12-27T10:17:26+00:00",
+      "sourceConnector": "ScholarshipHunter"
+    },
+    {
+      "id": "scholarshiphunter:https://euraxess.ec.europa.eu/jobs/490471",
+      "title": "Postdoc (f/m/x) - Redox Biology and Neurodegeneration",
+      "type": "Academic opportunity",
+      "organizer": "ScholarshipHunter listing",
+      "url": "https://euraxess.ec.europa.eu/jobs/490471",
+      "summary": "Area of research:Scientific / postdoctoral postsJob description:Postdoc (f/m/x) - Redox Biology and Neurodegeneration103096Full time39 hrs./weekNeuherberg near MunichAt Helmholtz Munich, we develop groundbreaking solutions for a healthier society in a rapidly changing world. We believe that diverse...",
+      "location": null,
+      "minAge": null,
+      "maxAge": null,
+      "eligibleCountries": [],
+      "budgetEur": null,
+      "deadline": null,
+      "source": "ScholarshipHunter",
+      "sourceType": "Public API/RSS",
+      "sourceUpdatedAt": "2026-12-27T10:17:26+00:00",
+      "sourceConnector": "ScholarshipHunter"
+    },
+    {
+      "id": "scholarshiphunter:https://euraxess.ec.europa.eu/jobs/490470",
+      "title": "PhD student: Programmable optomechanical networks as microscopic machines",
+      "type": "Academic opportunity",
+      "organizer": "ScholarshipHunter listing",
+      "url": "https://euraxess.ec.europa.eu/jobs/490470",
+      "summary": "Work ActivitiesAre you fascinated by how physical laws and symmetries govern the capabilities of materials and machines? Do you want to learn how to control photons and phonons in nanoscale resonators? Are you passionate about tinkering with and automating advanced optical setups? And would you like...",
+      "location": null,
+      "minAge": null,
+      "maxAge": null,
+      "eligibleCountries": [],
+      "budgetEur": null,
+      "deadline": null,
+      "source": "ScholarshipHunter",
+      "sourceType": "Public API/RSS",
+      "sourceUpdatedAt": "2026-12-27T10:17:26+00:00",
+      "sourceConnector": "ScholarshipHunter"
+    },
+    {
+      "id": "scholarshiphunter:https://euraxess.ec.europa.eu/jobs/490438",
+      "title": "PhD student ethics support in military healthcare",
+      "type": "Academic opportunity",
+      "organizer": "ScholarshipHunter listing",
+      "url": "https://euraxess.ec.europa.eu/jobs/490438",
+      "summary": "Your RoleAs a PhD candidate, you will be based in the Organization Theory section at the School of Business and Economics (SBE) of Vrije Universiteit Amsterdam (VU Amsterdam). You will work closely with the Netherlands Defence Academy and the Academic Collaborative Centre for Just Culture, Social...",
+      "location": null,
+      "minAge": null,
+      "maxAge": null,
+      "eligibleCountries": [],
+      "budgetEur": null,
+      "deadline": null,
+      "source": "ScholarshipHunter",
+      "sourceType": "Public API/RSS",
+      "sourceUpdatedAt": "2026-12-27T10:17:26+00:00",
+      "sourceConnector": "ScholarshipHunter"
+    },
+    {
+      "id": "scholarshiphunter:https://euraxess.ec.europa.eu/jobs/490442",
+      "title": "PhD in novel prokaryotic immune system",
+      "type": "Academic opportunity",
+      "organizer": "ScholarshipHunter listing",
+      "url": "https://euraxess.ec.europa.eu/jobs/490442",
+      "summary": "Are you interested in developing new research techniques to address unanswered research questions? Do you get excited about evolution, mobile genetic elements, and prokaryotic immunity? And are you looking for a multidisciplinary 4-year PhD position? We are looking for a PhD to study novel...",
+      "location": null,
+      "minAge": null,
+      "maxAge": null,
+      "eligibleCountries": [],
+      "budgetEur": null,
+      "deadline": null,
+      "source": "ScholarshipHunter",
+      "sourceType": "Public API/RSS",
+      "sourceUpdatedAt": "2026-12-27T10:17:26+00:00",
       "sourceConnector": "ScholarshipHunter"
     },
     {
