@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-27T13:15:04+00:00",
+  "checkedAt": "2026-12-28T16:37:34+00:00",
   "total": 51,
-  "reachable": 40,
+  "reachable": 42,
   "sources": {
     "https://youth.europa.eu/go-abroad_en": {
       "ok": true,
@@ -39,9 +39,9 @@
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-search"
     },
     "https://www.daad.de/en/study-and-research-in-germany/scholarships/": {
-      "ok": true,
-      "status": 200,
-      "url": "https://www.daad-interim.de/de/"
+      "ok": false,
+      "status": 403,
+      "error": "HTTPError"
     },
     "https://campusbourses.campusfrance.org/": {
       "ok": true,
@@ -129,9 +129,9 @@
       "url": "https://a2ascholarships.iccr.gov.in/"
     },
     "https://studyinindia.gov.in/": {
-      "ok": false,
-      "status": null,
-      "error": "URLError"
+      "ok": true,
+      "status": 200,
+      "url": "https://studyinindia.gov.in/"
     },
     "https://www.dfat.gov.au/people-to-people/australia-awards": {
       "ok": false,
@@ -154,9 +154,9 @@
       "url": "https://www.mitacs.ca/our-programs/globalink-research-internship-students/"
     },
     "https://www.oas.org/en/scholarships/": {
-      "ok": false,
-      "status": 403,
-      "error": "HTTPError"
+      "ok": true,
+      "status": 200,
+      "url": "https://www.oas.org/en/scholarships/"
     },
     "https://web.icetex.gov.co/becas/becas-para-estudios-en-el-exterior": {
       "ok": false,
@@ -214,9 +214,9 @@
       "url": "https://www.isdb.org/scholarships"
     },
     "https://www.unesco.org/en/fellowships": {
-      "ok": false,
-      "status": null,
-      "error": "ConnectionResetError"
+      "ok": true,
+      "status": 200,
+      "url": "https://www.unesco.org/en/fellowships"
     },
     "https://www.unicef.org/careers/internships": {
       "ok": true,
