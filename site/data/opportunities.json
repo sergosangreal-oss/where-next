@@ -1,34 +1,34 @@
 {
-  "updatedAt": "2026-12-29T23:29:44+00:00",
-  "listingCount": 423,
+  "updatedAt": "2026-12-30T06:09:20+00:00",
+  "listingCount": 424,
   "sources": [
     {
       "name": "European Tech Opportunities",
       "url": "https://techopportunities.eu/api/v1/opportunities",
       "ok": true,
       "count": 400,
-      "checkedAt": "2026-12-29T23:29:44+00:00"
+      "checkedAt": "2026-12-30T06:09:20+00:00"
     },
     {
       "name": "Opportunity Desk",
       "url": "https://opportunitydesk.org/feed/",
       "ok": true,
-      "count": 5,
-      "checkedAt": "2026-12-29T23:29:44+00:00"
+      "count": 6,
+      "checkedAt": "2026-12-30T06:09:20+00:00"
     },
     {
       "name": "ScholarshipHunter",
       "url": "https://scholarshiphunter.app/feed.xml",
       "ok": true,
       "count": 7,
-      "checkedAt": "2026-12-29T23:29:44+00:00"
+      "checkedAt": "2026-12-30T06:09:20+00:00"
     },
     {
       "name": "Grants.gov RSS",
       "url": "https://www.grants.gov/rss/GG_NewOppByCategory.xml",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-29T23:29:44+00:00",
+      "checkedAt": "2026-12-30T06:09:20+00:00",
       "error": "ParseError"
     },
     {
@@ -36,17 +36,71 @@
       "url": "https://api.grants.gov/v1/api/search2",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-29T23:29:44+00:00"
+      "checkedAt": "2026-12-30T06:09:20+00:00"
     },
     {
       "name": "ResearchRadar.at",
       "url": "https://researchradar.at/api/v1/grants",
       "ok": true,
       "count": 12,
-      "checkedAt": "2026-12-29T23:29:44+00:00"
+      "checkedAt": "2026-12-30T06:09:20+00:00"
     }
   ],
   "opportunities": [
+    {
+      "id": "opportunity desk:https://opportunitydesk.org/2026/12/30/nike-inc-n7-fund-2027/",
+      "title": "Nike Inc N7 Fund 2027 for Indigenous Youth (up to $25,000)",
+      "type": "Opportunity",
+      "organizer": "Opportunity Desk listing",
+      "url": "https://opportunitydesk.org/2026/12/30/nike-inc-n7-fund-2027/",
+      "summary": "Deadline: January 30, 2027 Applications are open for the Nike Inc N7 Fund 2027. Through the N7 Fund, NIKE, Inc. invests in nonprofits that serve Indigenous communities in North America. NIKE, Inc. supports nonprofit organizations that elevate Indigenous communities in North America by taking action to create a culture of belonging in sport that welcomes [...]",
+      "location": null,
+      "minAge": null,
+      "maxAge": null,
+      "eligibleCountries": [],
+      "budgetEur": null,
+      "deadline": "2027-01-30",
+      "source": "Opportunity Desk",
+      "sourceType": "Public API/RSS",
+      "sourceUpdatedAt": "2026-12-30T05:17:38+00:00",
+      "sourceConnector": "Opportunity Desk"
+    },
+    {
+      "id": "opportunity desk:https://opportunitydesk.org/2026/12/30/eui-school-of-transnational-governance-policy-leader-fellowship-2027/",
+      "title": "EUI School of Transnational Governance Policy Leader Fellowship 2027 (Fully-funded)",
+      "type": "Opportunity",
+      "organizer": "Opportunity Desk listing",
+      "url": "https://opportunitydesk.org/2026/12/30/eui-school-of-transnational-governance-policy-leader-fellowship-2027/",
+      "summary": "Deadline: February 22, 2027 Applications are open for the EUI School of Transnational Governance Policy Leader Fellowship 2027. The Policy Leader Fellowship (PLF) is a residential programme bringing together policy practitioners with substantial experience to the EUI’s School of Transnational Governance (STG) to develop practical responses to transnational policy challenges. By drawing on their professional [...]",
+      "location": null,
+      "minAge": null,
+      "maxAge": null,
+      "eligibleCountries": [],
+      "budgetEur": null,
+      "deadline": "2027-02-22",
+      "source": "Opportunity Desk",
+      "sourceType": "Public API/RSS",
+      "sourceUpdatedAt": "2026-12-30T05:07:13+00:00",
+      "sourceConnector": "Opportunity Desk"
+    },
+    {
+      "id": "opportunity desk:https://opportunitydesk.org/2026/12/30/hyundai-motor-group-scholarship-2027-2028/",
+      "title": "Hyundai Motor Group Scholarship 2027-2028 at SOAS University of London",
+      "type": "Opportunity",
+      "organizer": "Opportunity Desk listing",
+      "url": "https://opportunitydesk.org/2026/12/30/hyundai-motor-group-scholarship-2027-2028/",
+      "summary": "Deadline: March 5, 2027 Applications are open for the Hyundai Motor Group Scholarship 2027-2028 at SOAS University of London. Hyundai Motor Group is offering multiple scholarships intended to nurture talent from Africa at SOAS University of London. These scholarships aim to cultivate experts for sustainable development in Africa and will continue to establish long-term collaboration [...]",
+      "location": null,
+      "minAge": null,
+      "maxAge": null,
+      "eligibleCountries": [],
+      "budgetEur": null,
+      "deadline": "2027-03-05",
+      "source": "Opportunity Desk",
+      "sourceType": "Public API/RSS",
+      "sourceUpdatedAt": "2026-12-30T04:44:53+00:00",
+      "sourceConnector": "Opportunity Desk"
+    },
     {
       "id": "opportunity desk:https://opportunitydesk.org/2026/12/29/what-scholarship-applications-dont-always-capture-the-value-of-community-leadership-through-sports/",
       "title": "What Scholarship Applications Don’t Always Capture: The Value of Community Leadership Through Sports",
@@ -189,42 +243,6 @@
       "source": "Opportunity Desk",
       "sourceType": "Public API/RSS",
       "sourceUpdatedAt": "2026-12-29T10:10:40+00:00",
-      "sourceConnector": "Opportunity Desk"
-    },
-    {
-      "id": "opportunity desk:https://opportunitydesk.org/2026/12/29/renaissance-africa-energy-internship-2027/",
-      "title": "Renaissance Africa Energy Internship 2027",
-      "type": "Opportunity",
-      "organizer": "Opportunity Desk listing",
-      "url": "https://opportunitydesk.org/2026/12/29/renaissance-africa-energy-internship-2027/",
-      "summary": "Deadline: January 17, 2027 Applications are open for the Renaissance Africa Energy Internship 2027. The Renaissance Internship programme reflects Renaissance’s commitment to corporate social responsibility and support for the Student Industrial Work Experience Scheme (SIWES). This programme offers Nigerian students hands-on internship experience across multiple disciplines, fostering technical and professional growth. Renaissance Africa Energy Company [...]",
-      "location": null,
-      "minAge": null,
-      "maxAge": null,
-      "eligibleCountries": [],
-      "budgetEur": null,
-      "deadline": "2027-01-17",
-      "source": "Opportunity Desk",
-      "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-29T09:23:13+00:00",
-      "sourceConnector": "Opportunity Desk"
-    },
-    {
-      "id": "opportunity desk:https://opportunitydesk.org/2026/12/28/west-africa-regional-public-health-emergency-management-intermediate-training-2027/",
-      "title": "West Africa Regional Public Health Emergency Management (PHEM) Intermediate Training 2027",
-      "type": "Opportunity",
-      "organizer": "Opportunity Desk listing",
-      "url": "https://opportunitydesk.org/2026/12/28/west-africa-regional-public-health-emergency-management-intermediate-training-2027/",
-      "summary": "Deadline: January 31, 2027 Applications are open for the West Africa Regional Public Health Emergency Management (PHEM) Intermediate Training 2027. The program is designed for mid-career public health professionals from West Africa with experience managing Public Health Emergency Operations Centers (PHEOCs) or leading emergency preparedness and response programs in their countries. Ahead of the two-week [...]",
-      "location": null,
-      "minAge": null,
-      "maxAge": null,
-      "eligibleCountries": [],
-      "budgetEur": null,
-      "deadline": "2027-01-31",
-      "source": "Opportunity Desk",
-      "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-28T16:34:05+00:00",
       "sourceConnector": "Opportunity Desk"
     },
     {
