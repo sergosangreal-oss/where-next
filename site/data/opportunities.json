@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T14:23:36+00:00",
+  "updatedAt": "2026-12-31T23:29:30+00:00",
   "listingCount": 423,
   "sources": [
     {
@@ -7,28 +7,28 @@
       "url": "https://techopportunities.eu/api/v1/opportunities",
       "ok": true,
       "count": 400,
-      "checkedAt": "2026-12-31T14:23:36+00:00"
+      "checkedAt": "2026-12-31T23:29:30+00:00"
     },
     {
       "name": "Opportunity Desk",
       "url": "https://opportunitydesk.org/feed/",
       "ok": true,
       "count": 4,
-      "checkedAt": "2026-12-31T14:23:36+00:00"
+      "checkedAt": "2026-12-31T23:29:30+00:00"
     },
     {
       "name": "ScholarshipHunter",
       "url": "https://scholarshiphunter.app/feed.xml",
       "ok": true,
       "count": 6,
-      "checkedAt": "2026-12-31T14:23:36+00:00"
+      "checkedAt": "2026-12-31T23:29:30+00:00"
     },
     {
       "name": "Grants.gov RSS",
       "url": "https://www.grants.gov/rss/GG_NewOppByCategory.xml",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-31T14:23:36+00:00",
+      "checkedAt": "2026-12-31T23:29:30+00:00",
       "error": "ParseError"
     },
     {
@@ -36,17 +36,35 @@
       "url": "https://api.grants.gov/v1/api/search2",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-31T14:23:36+00:00"
+      "checkedAt": "2026-12-31T23:29:30+00:00"
     },
     {
       "name": "ResearchRadar.at",
       "url": "https://researchradar.at/api/v1/grants",
       "ok": true,
       "count": 12,
-      "checkedAt": "2026-12-31T14:23:36+00:00"
+      "checkedAt": "2026-12-31T23:29:30+00:00"
     }
   ],
   "opportunities": [
+    {
+      "id": "opportunity desk:https://opportunitydesk.org/2026/12/31/10-grant-opportunities-for-ngos-and-businesses-in-2027-december-31-2027/",
+      "title": "10 Grant Opportunities for NGOs and Businesses  in 2027 – December 31, 2027",
+      "type": "Opportunity",
+      "organizer": "Opportunity Desk listing",
+      "url": "https://opportunitydesk.org/2026/12/31/10-grant-opportunities-for-ngos-and-businesses-in-2027-december-31-2027/",
+      "summary": "1. SEARCA Travel Grant Program 2027SEARCA offers funding of up to US$1,200 to agricultural professionals, social scientists and graduate students from Southeast Asia to participate in scientific conferences. The programme prioritises research presentations that contribute to food security, farmers’ livelihoods, climate resilience or stronger agricultural institutions. Participation without a presentation may be considered where it [...]",
+      "location": null,
+      "minAge": null,
+      "maxAge": null,
+      "eligibleCountries": [],
+      "budgetEur": null,
+      "deadline": null,
+      "source": "Opportunity Desk",
+      "sourceType": "Public API/RSS",
+      "sourceUpdatedAt": "2026-12-31T19:35:35+00:00",
+      "sourceConnector": "Opportunity Desk"
+    },
     {
       "id": "opportunity desk:https://opportunitydesk.org/2026/12/31/searca-travel-grant-program-2027/",
       "title": "SEARCA Travel Grant Program 2027",
@@ -207,24 +225,6 @@
       "source": "Opportunity Desk",
       "sourceType": "Public API/RSS",
       "sourceUpdatedAt": "2026-12-31T08:26:05+00:00",
-      "sourceConnector": "Opportunity Desk"
-    },
-    {
-      "id": "opportunity desk:https://opportunitydesk.org/2026/12/31/srcd-us-policy-fellowship-program-2027-2028/",
-      "title": "SRCD U.S. Policy Fellowship Program 2027-2028",
-      "type": "Opportunity",
-      "organizer": "Opportunity Desk listing",
-      "url": "https://opportunitydesk.org/2026/12/31/srcd-us-policy-fellowship-program-2027-2028/",
-      "summary": "Deadline: February 8, 2027 Applications are open for the SRCD U.S. Policy Fellowship Program 2027. The SRCD Policy Fellowship immerses postdoctoral child development experts over one to two years in a U.S state agency or Congress where they work full time on child and family policy. With over 50 years in operation, this prestigious program [...]",
-      "location": null,
-      "minAge": null,
-      "maxAge": null,
-      "eligibleCountries": [],
-      "budgetEur": null,
-      "deadline": "2027-02-08",
-      "source": "Opportunity Desk",
-      "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2026-12-31T08:10:27+00:00",
       "sourceConnector": "Opportunity Desk"
     },
     {
