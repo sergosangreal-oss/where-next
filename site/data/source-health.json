@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-31T14:30:39+00:00",
+  "checkedAt": "2027-01-01T14:56:53+00:00",
   "total": 51,
-  "reachable": 40,
+  "reachable": 39,
   "sources": {
     "https://youth.europa.eu/go-abroad_en": {
       "ok": true,
@@ -39,9 +39,9 @@
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-search"
     },
     "https://www.daad.de/en/study-and-research-in-germany/scholarships/": {
-      "ok": true,
-      "status": 200,
-      "url": "https://www.daad-interim.de/de/"
+      "ok": false,
+      "status": 403,
+      "error": "HTTPError"
     },
     "https://campusbourses.campusfrance.org/": {
       "ok": true,
@@ -154,9 +154,9 @@
       "url": "https://www.mitacs.ca/our-programs/globalink-research-internship-students/"
     },
     "https://www.oas.org/en/scholarships/": {
-      "ok": true,
-      "status": 200,
-      "url": "https://www.oas.org/en/scholarships/"
+      "ok": false,
+      "status": 403,
+      "error": "HTTPError"
     },
     "https://web.icetex.gov.co/becas/becas-para-estudios-en-el-exterior": {
       "ok": false,
@@ -229,9 +229,9 @@
       "url": "https://www.unv.org/become-volunteer"
     },
     "https://www.who.int/careers/internship-programme": {
-      "ok": false,
-      "status": 400,
-      "error": "HTTP error"
+      "ok": true,
+      "status": 200,
+      "url": "https://www.who.int/careers/internship-programme"
     },
     "https://www.undp.org/careers": {
       "ok": false,
