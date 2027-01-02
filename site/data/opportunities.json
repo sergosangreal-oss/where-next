@@ -1,34 +1,34 @@
 {
-  "updatedAt": "2027-01-02T05:58:28+00:00",
-  "listingCount": 421,
+  "updatedAt": "2027-01-02T13:32:56+00:00",
+  "listingCount": 422,
   "sources": [
     {
       "name": "European Tech Opportunities",
       "url": "https://techopportunities.eu/api/v1/opportunities",
       "ok": true,
       "count": 400,
-      "checkedAt": "2027-01-02T05:58:28+00:00"
+      "checkedAt": "2027-01-02T13:32:56+00:00"
     },
     {
       "name": "Opportunity Desk",
       "url": "https://opportunitydesk.org/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2027-01-02T05:58:28+00:00"
+      "checkedAt": "2027-01-02T13:32:56+00:00"
     },
     {
       "name": "ScholarshipHunter",
       "url": "https://scholarshiphunter.app/feed.xml",
       "ok": true,
       "count": 6,
-      "checkedAt": "2027-01-02T05:58:28+00:00"
+      "checkedAt": "2027-01-02T13:32:56+00:00"
     },
     {
       "name": "Grants.gov RSS",
       "url": "https://www.grants.gov/rss/GG_NewOppByCategory.xml",
       "ok": false,
       "count": 0,
-      "checkedAt": "2027-01-02T05:58:28+00:00",
+      "checkedAt": "2027-01-02T13:32:56+00:00",
       "error": "ParseError"
     },
     {
@@ -36,24 +36,24 @@
       "url": "https://api.grants.gov/v1/api/search2",
       "ok": true,
       "count": 1,
-      "checkedAt": "2027-01-02T05:58:28+00:00"
+      "checkedAt": "2027-01-02T13:32:56+00:00"
     },
     {
       "name": "ResearchRadar.at",
       "url": "https://researchradar.at/api/v1/grants",
       "ok": true,
       "count": 12,
-      "checkedAt": "2027-01-02T05:58:28+00:00"
+      "checkedAt": "2027-01-02T13:32:56+00:00"
     }
   ],
   "opportunities": [
     {
-      "id": "scholarshiphunter:https://euraxess.ec.europa.eu/jobs/490847",
-      "title": "Postdoc on the Belonging of European Muslims to the EU",
+      "id": "scholarshiphunter:https://careers.tudelft.nl/job/Delft-Postdoc-Transdisciplinary-Action-Research-for-the-Green-Hydrogen-Transition-2628-CD/1379318357/",
+      "title": "Postdoc Transdisciplinary Action Research for the Green Hydrogen Transition",
       "type": "Academic opportunity",
       "organizer": "ScholarshipHunter listing",
-      "url": "https://euraxess.ec.europa.eu/jobs/490847",
-      "summary": "Postdoc on the Belonging of European Muslims to the EUVacaturetitel: Postdoc on the Belonging of European Muslims to the EU.The Institute for History at the University of Leiden invites applications for: Postdoc position (1,0 fte), 32 months from 1 May 2027 to 31 December 2029. The Institute for...",
+      "url": "https://careers.tudelft.nl/job/Delft-Postdoc-Transdisciplinary-Action-Research-for-the-Green-Hydrogen-Transition-2628-CD/1379318357/",
+      "summary": "Posting details available on the source page.",
       "location": null,
       "minAge": null,
       "maxAge": null,
@@ -62,16 +62,16 @@
       "deadline": null,
       "source": "ScholarshipHunter",
       "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2027-01-01T11:05:36+00:00",
+      "sourceUpdatedAt": "2027-01-02T10:24:04+00:00",
       "sourceConnector": "ScholarshipHunter"
     },
     {
-      "id": "scholarshiphunter:https://euraxess.ec.europa.eu/jobs/490849",
-      "title": "Postdoc Regulatory Science for Advanced Therapies",
+      "id": "scholarshiphunter:https://careers.tudelft.nl/job/Delft-Postdoc-The-Hydrodynamics-of-Offshore-Wind-Turbines-2628-CD/1379313357/",
+      "title": "Postdoc The Hydrodynamics of Offshore Wind Turbines",
       "type": "Academic opportunity",
       "organizer": "ScholarshipHunter listing",
-      "url": "https://euraxess.ec.europa.eu/jobs/490849",
-      "summary": "Postdoc Regulatory Science for Advanced Therapies",
+      "url": "https://careers.tudelft.nl/job/Delft-Postdoc-The-Hydrodynamics-of-Offshore-Wind-Turbines-2628-CD/1379313357/",
+      "summary": "Postdoc The Hydrodynamics of Offshore Wind Turbines",
       "location": null,
       "minAge": null,
       "maxAge": null,
@@ -80,16 +80,16 @@
       "deadline": null,
       "source": "ScholarshipHunter",
       "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2027-01-01T11:05:36+00:00",
+      "sourceUpdatedAt": "2027-01-02T10:24:04+00:00",
       "sourceConnector": "ScholarshipHunter"
     },
     {
-      "id": "scholarshiphunter:https://euraxess.ec.europa.eu/jobs/490848",
-      "title": "Post-doctoral researcher (1.0 FTE; 36 months)",
+      "id": "scholarshiphunter:https://careers.tudelft.nl/job/Delft-Postdoc-Impedance-Eduction-for-Acoustic-Liners-and-Perforated-Flap-Edge-Noise-Reduction-%28AMPERE%29-2628-CD/1379299457/",
+      "title": "Postdoc Impedance Eduction for Acoustic Liners and Perforated Flap Edge-Noise Reduction (AMPERE)",
       "type": "Academic opportunity",
       "organizer": "ScholarshipHunter listing",
-      "url": "https://euraxess.ec.europa.eu/jobs/490848",
-      "summary": "The Research Group Diplomacy and Global Affairs at the Institute of Security and Global Affairs (ISGA) is looking for a postdoctoral researcher with research and teaching expertise in International Relations.We are looking for a candidate carrying out promising research in international relations...",
+      "url": "https://careers.tudelft.nl/job/Delft-Postdoc-Impedance-Eduction-for-Acoustic-Liners-and-Perforated-Flap-Edge-Noise-Reduction-%28AMPERE%29-2628-CD/1379299457/",
+      "summary": "Posting details available on the source page.",
       "location": null,
       "minAge": null,
       "maxAge": null,
@@ -98,16 +98,16 @@
       "deadline": null,
       "source": "ScholarshipHunter",
       "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2027-01-01T11:05:36+00:00",
+      "sourceUpdatedAt": "2027-01-02T10:24:04+00:00",
       "sourceConnector": "ScholarshipHunter"
     },
     {
-      "id": "scholarshiphunter:https://careers.tudelft.nl/job/Delft-PhD-Position-Systems-Security-2628-CD/1379166457/",
-      "title": "PhD Position Systems Security",
+      "id": "scholarshiphunter:https://www.jobs.ac.uk/job/DUC008/epsrc-fibe3-cdt-phd-studentship-with-tracey-concrete-next-generation-low-carbon-crack-resistant-precast-shaft-and-tunnel-segments",
+      "title": "EPSRC FIBE3 CDT PhD Studentship with Tracey Concrete: Next Generation Low-carbon Crack-resistant Precast Shaft and Tunnel Segments",
       "type": "Academic opportunity",
       "organizer": "ScholarshipHunter listing",
-      "url": "https://careers.tudelft.nl/job/Delft-PhD-Position-Systems-Security-2628-CD/1379166457/",
-      "summary": "PhD Position Systems Security",
+      "url": "https://www.jobs.ac.uk/job/DUC008/epsrc-fibe3-cdt-phd-studentship-with-tracey-concrete-next-generation-low-carbon-crack-resistant-precast-shaft-and-tunnel-segments",
+      "summary": "Posting details available on the source page.",
       "location": null,
       "minAge": null,
       "maxAge": null,
@@ -116,16 +116,16 @@
       "deadline": null,
       "source": "ScholarshipHunter",
       "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2027-01-01T11:05:36+00:00",
+      "sourceUpdatedAt": "2027-01-02T10:24:04+00:00",
       "sourceConnector": "ScholarshipHunter"
     },
     {
-      "id": "scholarshiphunter:https://www.uef.fi/en/article/doctoral-defence-of-muhammad-tanveer-msc-1512027-synthesis-of-zero-dimensional-emerging-carbon",
-      "title": "Doctoral defence of Muhammad Tanveer, MSc, 15.1.2027: Synthesis of zero-dimensional emerging carbon nanostructures via flame spray pyrolysis: structure to optical properties relationship",
+      "id": "scholarshiphunter:https://www.jobs.ac.uk/job/DUC007/epsrc-fibe3-cdt-phd-studentship-with-m-group-low-whole-life-carbon-cementitious-repair-materials-for-future-infrastructure",
+      "title": "EPSRC FIBE3 CDT PhD Studentship with M Group: Low Whole Life Carbon Cementitious Repair Materials for Future Infrastructure",
       "type": "Academic opportunity",
       "organizer": "ScholarshipHunter listing",
-      "url": "https://www.uef.fi/en/article/doctoral-defence-of-muhammad-tanveer-msc-1512027-synthesis-of-zero-dimensional-emerging-carbon",
-      "summary": "Doctoral defence of Muhammad Tanveer, MSc, 15.1.2027: Synthesis of zero-dimensional emerging carbon nanostructures via flame spray pyrolysis: structure to optical properties relationship",
+      "url": "https://www.jobs.ac.uk/job/DUC007/epsrc-fibe3-cdt-phd-studentship-with-m-group-low-whole-life-carbon-cementitious-repair-materials-for-future-infrastructure",
+      "summary": "Posting details available on the source page.",
       "location": null,
       "minAge": null,
       "maxAge": null,
@@ -134,7 +134,25 @@
       "deadline": null,
       "source": "ScholarshipHunter",
       "sourceType": "Public API/RSS",
-      "sourceUpdatedAt": "2027-01-01T11:05:36+00:00",
+      "sourceUpdatedAt": "2027-01-02T10:24:04+00:00",
+      "sourceConnector": "ScholarshipHunter"
+    },
+    {
+      "id": "scholarshiphunter:https://euraxess.ec.europa.eu/jobs/490853",
+      "title": "Doctoral student in Physics – Photocatalysis Modelling for PFAS Destruction",
+      "type": "Academic opportunity",
+      "organizer": "ScholarshipHunter listing",
+      "url": "https://euraxess.ec.europa.eu/jobs/490853",
+      "summary": "DescriptionThe Faculty of Health, Science and Technology invites applications for a doctoral studentship in Physics at the Department of Engineering and Physics.How can atomistic modelling reveal the fundamental mechanisms of photocatalysis and enable the discovery of organic materials capable of...",
+      "location": null,
+      "minAge": null,
+      "maxAge": null,
+      "eligibleCountries": [],
+      "budgetEur": null,
+      "deadline": null,
+      "source": "ScholarshipHunter",
+      "sourceType": "Public API/RSS",
+      "sourceUpdatedAt": "2027-01-02T10:24:04+00:00",
       "sourceConnector": "ScholarshipHunter"
     },
     {
