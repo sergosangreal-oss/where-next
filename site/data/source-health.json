@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2027-01-01T14:56:53+00:00",
+  "checkedAt": "2027-01-02T13:42:48+00:00",
   "total": 51,
-  "reachable": 39,
+  "reachable": 40,
   "sources": {
     "https://youth.europa.eu/go-abroad_en": {
       "ok": true,
@@ -129,9 +129,9 @@
       "url": "https://a2ascholarships.iccr.gov.in/"
     },
     "https://studyinindia.gov.in/": {
-      "ok": false,
-      "status": null,
-      "error": "URLError"
+      "ok": true,
+      "status": 200,
+      "url": "https://studyinindia.gov.in/"
     },
     "https://www.dfat.gov.au/people-to-people/australia-awards": {
       "ok": false,
